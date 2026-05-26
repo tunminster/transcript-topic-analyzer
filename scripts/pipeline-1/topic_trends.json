@@ -1,0 +1,3161 @@
+[
+  {
+    "topic": "compliance",
+    "meeting_count": 23,
+    "total_duration_hours": 13.85,
+    "average_duration_hours": 0.6,
+    "trend_score": 20.25,
+    "trend_level": "Critical Trend",
+    "insight": "The topic 'compliance' appeared in 23 meetings with 13.85 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance reporting",
+    "meeting_count": 19,
+    "total_duration_hours": 11.42,
+    "average_duration_hours": 0.6,
+    "trend_score": 16.73,
+    "trend_level": "Critical Trend",
+    "insight": "The topic 'compliance reporting' appeared in 19 meetings with 11.42 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "renewal",
+    "meeting_count": 17,
+    "total_duration_hours": 11.5,
+    "average_duration_hours": 0.68,
+    "trend_score": 15.35,
+    "trend_level": "Critical Trend",
+    "insight": "The topic 'renewal' appeared in 17 meetings with 11.5 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "churn risk",
+    "meeting_count": 14,
+    "total_duration_hours": 6.51,
+    "average_duration_hours": 0.46,
+    "trend_score": 11.75,
+    "trend_level": "Strong Trend",
+    "insight": "The topic 'churn risk' appeared in 14 meetings with 6.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "onboarding",
+    "meeting_count": 9,
+    "total_duration_hours": 5.76,
+    "average_duration_hours": 0.64,
+    "trend_score": 8.03,
+    "trend_level": "Strong Trend",
+    "insight": "The topic 'onboarding' appeared in 9 meetings with 5.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "outage",
+    "meeting_count": 8,
+    "total_duration_hours": 4.82,
+    "average_duration_hours": 0.6,
+    "trend_score": 7.05,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'outage' appeared in 8 meetings with 4.82 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident response",
+    "meeting_count": 8,
+    "total_duration_hours": 4.12,
+    "average_duration_hours": 0.52,
+    "trend_score": 6.84,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'incident response' appeared in 8 meetings with 4.12 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product launch",
+    "meeting_count": 7,
+    "total_duration_hours": 3.64,
+    "average_duration_hours": 0.52,
+    "trend_score": 5.99,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'product launch' appeared in 7 meetings with 3.64 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident communication",
+    "meeting_count": 7,
+    "total_duration_hours": 2.86,
+    "average_duration_hours": 0.41,
+    "trend_score": 5.76,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'incident communication' appeared in 7 meetings with 2.86 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "feature request",
+    "meeting_count": 6,
+    "total_duration_hours": 2.57,
+    "average_duration_hours": 0.43,
+    "trend_score": 4.97,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'feature request' appeared in 6 meetings with 2.57 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "platform outage",
+    "meeting_count": 6,
+    "total_duration_hours": 2.21,
+    "average_duration_hours": 0.37,
+    "trend_score": 4.86,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'platform outage' appeared in 6 meetings with 2.21 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "pricing",
+    "meeting_count": 5,
+    "total_duration_hours": 3.72,
+    "average_duration_hours": 0.74,
+    "trend_score": 4.62,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'pricing' appeared in 5 meetings with 3.72 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "multi-framework support",
+    "meeting_count": 5,
+    "total_duration_hours": 3.4,
+    "average_duration_hours": 0.68,
+    "trend_score": 4.52,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'multi-framework support' appeared in 5 meetings with 3.4 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product roadmap",
+    "meeting_count": 5,
+    "total_duration_hours": 2.74,
+    "average_duration_hours": 0.55,
+    "trend_score": 4.32,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'product roadmap' appeared in 5 meetings with 2.74 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "outage post-mortem",
+    "meeting_count": 5,
+    "total_duration_hours": 2.71,
+    "average_duration_hours": 0.54,
+    "trend_score": 4.31,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'outage post-mortem' appeared in 5 meetings with 2.71 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "identity management",
+    "meeting_count": 5,
+    "total_duration_hours": 2.57,
+    "average_duration_hours": 0.51,
+    "trend_score": 4.27,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'identity management' appeared in 5 meetings with 2.57 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sprint planning",
+    "meeting_count": 5,
+    "total_duration_hours": 2.42,
+    "average_duration_hours": 0.48,
+    "trend_score": 4.23,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'sprint planning' appeared in 5 meetings with 2.42 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "service outage",
+    "meeting_count": 5,
+    "total_duration_hours": 2.12,
+    "average_duration_hours": 0.42,
+    "trend_score": 4.14,
+    "trend_level": "Moderate Trend",
+    "insight": "The topic 'service outage' appeared in 5 meetings with 2.12 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "pci dss",
+    "meeting_count": 4,
+    "total_duration_hours": 2.9,
+    "average_duration_hours": 0.72,
+    "trend_score": 3.67,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'pci dss' appeared in 4 meetings with 2.9 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product demo",
+    "meeting_count": 4,
+    "total_duration_hours": 2.55,
+    "average_duration_hours": 0.64,
+    "trend_score": 3.56,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product demo' appeared in 4 meetings with 2.55 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "roadmap planning",
+    "meeting_count": 4,
+    "total_duration_hours": 2.47,
+    "average_duration_hours": 0.62,
+    "trend_score": 3.54,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'roadmap planning' appeared in 4 meetings with 2.47 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident review",
+    "meeting_count": 4,
+    "total_duration_hours": 2.22,
+    "average_duration_hours": 0.56,
+    "trend_score": 3.47,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident review' appeared in 4 meetings with 2.22 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "hipaa compliance",
+    "meeting_count": 4,
+    "total_duration_hours": 2.11,
+    "average_duration_hours": 0.53,
+    "trend_score": 3.43,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'hipaa compliance' appeared in 4 meetings with 2.11 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "infrastructure reliability",
+    "meeting_count": 4,
+    "total_duration_hours": 1.94,
+    "average_duration_hours": 0.48,
+    "trend_score": 3.38,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'infrastructure reliability' appeared in 4 meetings with 1.94 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product bug",
+    "meeting_count": 4,
+    "total_duration_hours": 1.7,
+    "average_duration_hours": 0.42,
+    "trend_score": 3.31,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product bug' appeared in 4 meetings with 1.7 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "support response time",
+    "meeting_count": 4,
+    "total_duration_hours": 1.65,
+    "average_duration_hours": 0.41,
+    "trend_score": 3.29,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'support response time' appeared in 4 meetings with 1.65 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "audit preparation",
+    "meeting_count": 4,
+    "total_duration_hours": 1.65,
+    "average_duration_hours": 0.41,
+    "trend_score": 3.29,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'audit preparation' appeared in 4 meetings with 1.65 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "billing dispute",
+    "meeting_count": 4,
+    "total_duration_hours": 1.53,
+    "average_duration_hours": 0.38,
+    "trend_score": 3.26,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'billing dispute' appeared in 4 meetings with 1.53 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "technical issue",
+    "meeting_count": 4,
+    "total_duration_hours": 1.3,
+    "average_duration_hours": 0.33,
+    "trend_score": 3.19,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'technical issue' appeared in 4 meetings with 1.3 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "workaround",
+    "meeting_count": 4,
+    "total_duration_hours": 1.1,
+    "average_duration_hours": 0.28,
+    "trend_score": 3.13,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'workaround' appeared in 4 meetings with 1.1 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "alert fatigue",
+    "meeting_count": 3,
+    "total_duration_hours": 1.91,
+    "average_duration_hours": 0.64,
+    "trend_score": 2.67,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'alert fatigue' appeared in 3 meetings with 1.91 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "competitive evaluation",
+    "meeting_count": 3,
+    "total_duration_hours": 1.9,
+    "average_duration_hours": 0.63,
+    "trend_score": 2.67,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'competitive evaluation' appeared in 3 meetings with 1.9 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "competitive threat",
+    "meeting_count": 3,
+    "total_duration_hours": 1.83,
+    "average_duration_hours": 0.61,
+    "trend_score": 2.65,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'competitive threat' appeared in 3 meetings with 1.83 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "hipaa",
+    "meeting_count": 3,
+    "total_duration_hours": 1.8,
+    "average_duration_hours": 0.6,
+    "trend_score": 2.64,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'hipaa' appeared in 3 meetings with 1.8 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "siem integration",
+    "meeting_count": 3,
+    "total_duration_hours": 1.63,
+    "average_duration_hours": 0.54,
+    "trend_score": 2.59,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'siem integration' appeared in 3 meetings with 1.63 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "backup and recovery",
+    "meeting_count": 3,
+    "total_duration_hours": 1.59,
+    "average_duration_hours": 0.53,
+    "trend_score": 2.58,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'backup and recovery' appeared in 3 meetings with 1.59 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product feedback",
+    "meeting_count": 3,
+    "total_duration_hours": 1.58,
+    "average_duration_hours": 0.53,
+    "trend_score": 2.57,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product feedback' appeared in 3 meetings with 1.58 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "healthcare",
+    "meeting_count": 3,
+    "total_duration_hours": 1.51,
+    "average_duration_hours": 0.5,
+    "trend_score": 2.55,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'healthcare' appeared in 3 meetings with 1.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "soc 2",
+    "meeting_count": 3,
+    "total_duration_hours": 1.51,
+    "average_duration_hours": 0.5,
+    "trend_score": 2.55,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'soc 2' appeared in 3 meetings with 1.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "customer retention",
+    "meeting_count": 3,
+    "total_duration_hours": 1.46,
+    "average_duration_hours": 0.49,
+    "trend_score": 2.54,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'customer retention' appeared in 3 meetings with 1.46 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "false positives",
+    "meeting_count": 3,
+    "total_duration_hours": 1.43,
+    "average_duration_hours": 0.48,
+    "trend_score": 2.53,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'false positives' appeared in 3 meetings with 1.43 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "platform reliability",
+    "meeting_count": 3,
+    "total_duration_hours": 1.38,
+    "average_duration_hours": 0.46,
+    "trend_score": 2.51,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'platform reliability' appeared in 3 meetings with 1.38 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "data retention",
+    "meeting_count": 3,
+    "total_duration_hours": 1.32,
+    "average_duration_hours": 0.44,
+    "trend_score": 2.5,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'data retention' appeared in 3 meetings with 1.32 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sla breach",
+    "meeting_count": 3,
+    "total_duration_hours": 1.29,
+    "average_duration_hours": 0.43,
+    "trend_score": 2.49,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sla breach' appeared in 3 meetings with 1.29 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "customer communication",
+    "meeting_count": 3,
+    "total_duration_hours": 1.23,
+    "average_duration_hours": 0.41,
+    "trend_score": 2.47,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'customer communication' appeared in 3 meetings with 1.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "ot security",
+    "meeting_count": 3,
+    "total_duration_hours": 1.24,
+    "average_duration_hours": 0.41,
+    "trend_score": 2.47,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'ot security' appeared in 3 meetings with 1.24 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sprint retrospective",
+    "meeting_count": 3,
+    "total_duration_hours": 1.17,
+    "average_duration_hours": 0.39,
+    "trend_score": 2.45,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sprint retrospective' appeared in 3 meetings with 1.17 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "identity & access management",
+    "meeting_count": 2,
+    "total_duration_hours": 1.67,
+    "average_duration_hours": 0.83,
+    "trend_score": 1.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'identity & access management' appeared in 2 meetings with 1.67 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "outage follow-up",
+    "meeting_count": 2,
+    "total_duration_hours": 1.66,
+    "average_duration_hours": 0.83,
+    "trend_score": 1.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'outage follow-up' appeared in 2 meetings with 1.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "contract negotiation",
+    "meeting_count": 2,
+    "total_duration_hours": 1.37,
+    "average_duration_hours": 0.69,
+    "trend_score": 1.81,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'contract negotiation' appeared in 2 meetings with 1.37 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product update",
+    "meeting_count": 2,
+    "total_duration_hours": 1.35,
+    "average_duration_hours": 0.68,
+    "trend_score": 1.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product update' appeared in 2 meetings with 1.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "launch readiness",
+    "meeting_count": 2,
+    "total_duration_hours": 1.35,
+    "average_duration_hours": 0.68,
+    "trend_score": 1.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'launch readiness' appeared in 2 meetings with 1.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "customer escalation",
+    "meeting_count": 2,
+    "total_duration_hours": 1.3,
+    "average_duration_hours": 0.65,
+    "trend_score": 1.79,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'customer escalation' appeared in 2 meetings with 1.3 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "competitive displacement",
+    "meeting_count": 2,
+    "total_duration_hours": 1.25,
+    "average_duration_hours": 0.62,
+    "trend_score": 1.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'competitive displacement' appeared in 2 meetings with 1.25 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "identity access management",
+    "meeting_count": 2,
+    "total_duration_hours": 1.2,
+    "average_duration_hours": 0.6,
+    "trend_score": 1.76,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'identity access management' appeared in 2 meetings with 1.2 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "reliability engineering",
+    "meeting_count": 2,
+    "total_duration_hours": 1.12,
+    "average_duration_hours": 0.56,
+    "trend_score": 1.74,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'reliability engineering' appeared in 2 meetings with 1.12 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sla compliance",
+    "meeting_count": 2,
+    "total_duration_hours": 1.08,
+    "average_duration_hours": 0.54,
+    "trend_score": 1.72,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sla compliance' appeared in 2 meetings with 1.08 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "pipeline reliability",
+    "meeting_count": 2,
+    "total_duration_hours": 1.08,
+    "average_duration_hours": 0.54,
+    "trend_score": 1.72,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'pipeline reliability' appeared in 2 meetings with 1.08 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "logvault integration",
+    "meeting_count": 2,
+    "total_duration_hours": 1.03,
+    "average_duration_hours": 0.52,
+    "trend_score": 1.71,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'logvault integration' appeared in 2 meetings with 1.03 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "soc 2 compliance",
+    "meeting_count": 2,
+    "total_duration_hours": 1.03,
+    "average_duration_hours": 0.52,
+    "trend_score": 1.71,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'soc 2 compliance' appeared in 2 meetings with 1.03 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product outage",
+    "meeting_count": 2,
+    "total_duration_hours": 0.99,
+    "average_duration_hours": 0.49,
+    "trend_score": 1.7,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product outage' appeared in 2 meetings with 0.99 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "circuit breaker",
+    "meeting_count": 2,
+    "total_duration_hours": 0.96,
+    "average_duration_hours": 0.48,
+    "trend_score": 1.69,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'circuit breaker' appeared in 2 meetings with 0.96 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "multi-framework compliance",
+    "meeting_count": 2,
+    "total_duration_hours": 0.93,
+    "average_duration_hours": 0.47,
+    "trend_score": 1.68,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'multi-framework compliance' appeared in 2 meetings with 0.93 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "competitor evaluation",
+    "meeting_count": 2,
+    "total_duration_hours": 0.95,
+    "average_duration_hours": 0.47,
+    "trend_score": 1.68,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'competitor evaluation' appeared in 2 meetings with 0.95 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "overage charges",
+    "meeting_count": 2,
+    "total_duration_hours": 0.92,
+    "average_duration_hours": 0.46,
+    "trend_score": 1.68,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'overage charges' appeared in 2 meetings with 0.92 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "pci dss compliance",
+    "meeting_count": 2,
+    "total_duration_hours": 0.92,
+    "average_duration_hours": 0.46,
+    "trend_score": 1.68,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'pci dss compliance' appeared in 2 meetings with 0.92 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "feature gap",
+    "meeting_count": 2,
+    "total_duration_hours": 0.89,
+    "average_duration_hours": 0.45,
+    "trend_score": 1.67,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'feature gap' appeared in 2 meetings with 0.89 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "audit workflow",
+    "meeting_count": 2,
+    "total_duration_hours": 0.9,
+    "average_duration_hours": 0.45,
+    "trend_score": 1.67,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'audit workflow' appeared in 2 meetings with 0.9 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "technical debt",
+    "meeting_count": 2,
+    "total_duration_hours": 0.89,
+    "average_duration_hours": 0.45,
+    "trend_score": 1.67,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'technical debt' appeared in 2 meetings with 0.89 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "iso 27001",
+    "meeting_count": 2,
+    "total_duration_hours": 0.87,
+    "average_duration_hours": 0.43,
+    "trend_score": 1.66,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'iso 27001' appeared in 2 meetings with 0.87 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "soc 2 audit",
+    "meeting_count": 2,
+    "total_duration_hours": 0.83,
+    "average_duration_hours": 0.41,
+    "trend_score": 1.65,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'soc 2 audit' appeared in 2 meetings with 0.83 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "pipeline failure",
+    "meeting_count": 2,
+    "total_duration_hours": 0.77,
+    "average_duration_hours": 0.39,
+    "trend_score": 1.63,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'pipeline failure' appeared in 2 meetings with 0.77 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "scim provisioning",
+    "meeting_count": 2,
+    "total_duration_hours": 0.78,
+    "average_duration_hours": 0.39,
+    "trend_score": 1.63,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'scim provisioning' appeared in 2 meetings with 0.78 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "backup performance",
+    "meeting_count": 2,
+    "total_duration_hours": 0.73,
+    "average_duration_hours": 0.36,
+    "trend_score": 1.62,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'backup performance' appeared in 2 meetings with 0.73 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "financial services",
+    "meeting_count": 2,
+    "total_duration_hours": 0.75,
+    "average_duration_hours": 0.38,
+    "trend_score": 1.62,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'financial services' appeared in 2 meetings with 0.75 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "roadmap prioritization",
+    "meeting_count": 2,
+    "total_duration_hours": 0.7,
+    "average_duration_hours": 0.35,
+    "trend_score": 1.61,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'roadmap prioritization' appeared in 2 meetings with 0.7 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "post-mortem",
+    "meeting_count": 2,
+    "total_duration_hours": 0.71,
+    "average_duration_hours": 0.35,
+    "trend_score": 1.61,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'post-mortem' appeared in 2 meetings with 0.71 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "renewal risk",
+    "meeting_count": 2,
+    "total_duration_hours": 0.7,
+    "average_duration_hours": 0.35,
+    "trend_score": 1.61,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'renewal risk' appeared in 2 meetings with 0.7 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "threat monitoring",
+    "meeting_count": 2,
+    "total_duration_hours": 0.68,
+    "average_duration_hours": 0.34,
+    "trend_score": 1.6,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'threat monitoring' appeared in 2 meetings with 0.68 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "backup failure",
+    "meeting_count": 2,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.34,
+    "trend_score": 1.6,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'backup failure' appeared in 2 meetings with 0.67 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "escalation",
+    "meeting_count": 2,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.3,
+    "trend_score": 1.58,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'escalation' appeared in 2 meetings with 0.61 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident communication failure",
+    "meeting_count": 2,
+    "total_duration_hours": 0.5,
+    "average_duration_hours": 0.25,
+    "trend_score": 1.55,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident communication failure' appeared in 2 meetings with 0.5 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "data backfill",
+    "meeting_count": 2,
+    "total_duration_hours": 0.5,
+    "average_duration_hours": 0.25,
+    "trend_score": 1.55,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'data backfill' appeared in 2 meetings with 0.5 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "alert latency",
+    "meeting_count": 2,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.23,
+    "trend_score": 1.54,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'alert latency' appeared in 2 meetings with 0.47 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "early access program",
+    "meeting_count": 2,
+    "total_duration_hours": 0.38,
+    "average_duration_hours": 0.19,
+    "trend_score": 1.51,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'early access program' appeared in 2 meetings with 0.38 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident post-mortem",
+    "meeting_count": 1,
+    "total_duration_hours": 0.9,
+    "average_duration_hours": 0.9,
+    "trend_score": 0.97,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident post-mortem' appeared in 1 meetings with 0.9 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product expansion",
+    "meeting_count": 1,
+    "total_duration_hours": 0.9,
+    "average_duration_hours": 0.9,
+    "trend_score": 0.97,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product expansion' appeared in 1 meetings with 0.9 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "early access",
+    "meeting_count": 1,
+    "total_duration_hours": 0.9,
+    "average_duration_hours": 0.9,
+    "trend_score": 0.97,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'early access' appeared in 1 meetings with 0.9 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "upgrade rollout",
+    "meeting_count": 1,
+    "total_duration_hours": 0.91,
+    "average_duration_hours": 0.91,
+    "trend_score": 0.97,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'upgrade rollout' appeared in 1 meetings with 0.91 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "mfa enforcement",
+    "meeting_count": 1,
+    "total_duration_hours": 0.88,
+    "average_duration_hours": 0.88,
+    "trend_score": 0.96,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'mfa enforcement' appeared in 1 meetings with 0.88 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "support escalation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.88,
+    "average_duration_hours": 0.88,
+    "trend_score": 0.96,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'support escalation' appeared in 1 meetings with 0.88 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "proof of concept",
+    "meeting_count": 1,
+    "total_duration_hours": 0.82,
+    "average_duration_hours": 0.82,
+    "trend_score": 0.95,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'proof of concept' appeared in 1 meetings with 0.82 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "audit automation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.82,
+    "average_duration_hours": 0.82,
+    "trend_score": 0.95,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'audit automation' appeared in 1 meetings with 0.82 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "audit readiness",
+    "meeting_count": 1,
+    "total_duration_hours": 0.84,
+    "average_duration_hours": 0.84,
+    "trend_score": 0.95,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'audit readiness' appeared in 1 meetings with 0.84 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.84,
+    "average_duration_hours": 0.84,
+    "trend_score": 0.95,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product integration' appeared in 1 meetings with 0.84 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "feature requests",
+    "meeting_count": 1,
+    "total_duration_hours": 0.8,
+    "average_duration_hours": 0.8,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'feature requests' appeared in 1 meetings with 0.8 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "internal monitoring failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.8,
+    "average_duration_hours": 0.8,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'internal monitoring failure' appeared in 1 meetings with 0.8 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "api rate limits",
+    "meeting_count": 1,
+    "total_duration_hours": 0.81,
+    "average_duration_hours": 0.81,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'api rate limits' appeared in 1 meetings with 0.81 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance roadmap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.81,
+    "average_duration_hours": 0.81,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'compliance roadmap' appeared in 1 meetings with 0.81 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "data backup",
+    "meeting_count": 1,
+    "total_duration_hours": 0.81,
+    "average_duration_hours": 0.81,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'data backup' appeared in 1 meetings with 0.81 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "threat detection",
+    "meeting_count": 1,
+    "total_duration_hours": 0.81,
+    "average_duration_hours": 0.81,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'threat detection' appeared in 1 meetings with 0.81 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "support issue",
+    "meeting_count": 1,
+    "total_duration_hours": 0.81,
+    "average_duration_hours": 0.81,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'support issue' appeared in 1 meetings with 0.81 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "scim / provisioning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.79,
+    "average_duration_hours": 0.79,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'scim / provisioning' appeared in 1 meetings with 0.79 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "adaptive mfa",
+    "meeting_count": 1,
+    "total_duration_hours": 0.79,
+    "average_duration_hours": 0.79,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'adaptive mfa' appeared in 1 meetings with 0.79 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.79,
+    "average_duration_hours": 0.79,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'compliance integration' appeared in 1 meetings with 0.79 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "competitive landscape",
+    "meeting_count": 1,
+    "total_duration_hours": 0.79,
+    "average_duration_hours": 0.79,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'competitive landscape' appeared in 1 meetings with 0.79 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sla review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.8,
+    "average_duration_hours": 0.8,
+    "trend_score": 0.94,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sla review' appeared in 1 meetings with 0.8 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "deployment planning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'deployment planning' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "reliability incident",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'reliability incident' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "cloud infrastructure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'cloud infrastructure' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "integrations",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'integrations' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product upsell",
+    "meeting_count": 1,
+    "total_duration_hours": 0.78,
+    "average_duration_hours": 0.78,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product upsell' appeared in 1 meetings with 0.78 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "hybrid environment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'hybrid environment' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "data protection",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'data protection' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "retail seasonality",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'retail seasonality' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "post-incident review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'post-incident review' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance risk",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'compliance risk' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "internal communications",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'internal communications' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product early access",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "trend_score": 0.93,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product early access' appeared in 1 meetings with 0.76 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "hybrid backup strategy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.72,
+    "average_duration_hours": 0.72,
+    "trend_score": 0.92,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'hybrid backup strategy' appeared in 1 meetings with 0.72 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "disaster recovery testing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.72,
+    "average_duration_hours": 0.72,
+    "trend_score": 0.92,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'disaster recovery testing' appeared in 1 meetings with 0.72 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "data retention policies",
+    "meeting_count": 1,
+    "total_duration_hours": 0.72,
+    "average_duration_hours": 0.72,
+    "trend_score": 0.92,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'data retention policies' appeared in 1 meetings with 0.72 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "healthcare data management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.72,
+    "average_duration_hours": 0.72,
+    "trend_score": 0.92,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'healthcare data management' appeared in 1 meetings with 0.72 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "vendor review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.72,
+    "average_duration_hours": 0.72,
+    "trend_score": 0.92,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'vendor review' appeared in 1 meetings with 0.72 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "post-mortem follow-up",
+    "meeting_count": 1,
+    "total_duration_hours": 0.75,
+    "average_duration_hours": 0.75,
+    "trend_score": 0.92,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'post-mortem follow-up' appeared in 1 meetings with 0.75 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance bug",
+    "meeting_count": 1,
+    "total_duration_hours": 0.75,
+    "average_duration_hours": 0.75,
+    "trend_score": 0.92,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'compliance bug' appeared in 1 meetings with 0.75 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "load testing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.75,
+    "average_duration_hours": 0.75,
+    "trend_score": 0.92,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'load testing' appeared in 1 meetings with 0.75 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "runbook",
+    "meeting_count": 1,
+    "total_duration_hours": 0.75,
+    "average_duration_hours": 0.75,
+    "trend_score": 0.92,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'runbook' appeared in 1 meetings with 0.75 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "cloud expansion",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "trend_score": 0.91,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'cloud expansion' appeared in 1 meetings with 0.69 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "quarterly business review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "trend_score": 0.91,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'quarterly business review' appeared in 1 meetings with 0.69 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "disaster recovery",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "trend_score": 0.91,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'disaster recovery' appeared in 1 meetings with 0.69 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "deployment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.71,
+    "average_duration_hours": 0.71,
+    "trend_score": 0.91,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'deployment' appeared in 1 meetings with 0.71 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "qa sign-off",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "trend_score": 0.91,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'qa sign-off' appeared in 1 meetings with 0.69 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "safari bug",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "trend_score": 0.91,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'safari bug' appeared in 1 meetings with 0.69 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "hipaa validation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "trend_score": 0.91,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'hipaa validation' appeared in 1 meetings with 0.69 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident communications",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "trend_score": 0.91,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident communications' appeared in 1 meetings with 0.69 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "role management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'role management' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "session timeout policy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'session timeout policy' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "api rate limiting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'api rate limiting' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "documentation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'documentation' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident impact",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident impact' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "soc 2 type ii audit",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'soc 2 type ii audit' appeared in 1 meetings with 0.67 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "audit evidence packaging",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'audit evidence packaging' appeared in 1 meetings with 0.67 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product dogfooding",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product dogfooding' appeared in 1 meetings with 0.67 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "customer renewals",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'customer renewals' appeared in 1 meetings with 0.67 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "hipaa reporting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'hipaa reporting' appeared in 1 meetings with 0.67 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance tooling",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'compliance tooling' appeared in 1 meetings with 0.67 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "feature gaps",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'feature gaps' appeared in 1 meetings with 0.67 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "roadmap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'roadmap' appeared in 1 meetings with 0.67 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "expansion",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'expansion' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "healthcare security",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'healthcare security' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "identity roadmap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'identity roadmap' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "mfa policy engine",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'mfa policy engine' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sso connectors",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sso connectors' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "qa process",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'qa process' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "infrastructure bottleneck",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "trend_score": 0.9,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'infrastructure bottleneck' appeared in 1 meetings with 0.66 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "access control",
+    "meeting_count": 1,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.61,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'access control' appeared in 1 meetings with 0.61 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "change management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.61,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'change management' appeared in 1 meetings with 0.61 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident tracking",
+    "meeting_count": 1,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.61,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident tracking' appeared in 1 meetings with 0.61 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "vendor management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.61,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'vendor management' appeared in 1 meetings with 0.61 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "security training",
+    "meeting_count": 1,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.61,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'security training' appeared in 1 meetings with 0.61 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "detection tuning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.6,
+    "average_duration_hours": 0.6,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'detection tuning' appeared in 1 meetings with 0.6 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "configuration review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'configuration review' appeared in 1 meetings with 0.59 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "identity deployment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'identity deployment' appeared in 1 meetings with 0.59 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "privileged access management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'privileged access management' appeared in 1 meetings with 0.59 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "mfa migration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'mfa migration' appeared in 1 meetings with 0.59 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance audit",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'compliance audit' appeared in 1 meetings with 0.59 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "entra id integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'entra id integration' appeared in 1 meetings with 0.59 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "outage remediation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'outage remediation' appeared in 1 meetings with 0.59 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "security monitoring",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'security monitoring' appeared in 1 meetings with 0.59 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "postmortem planning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'postmortem planning' appeared in 1 meetings with 0.59 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "alert tuning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.6,
+    "average_duration_hours": 0.6,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'alert tuning' appeared in 1 meetings with 0.6 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "alert routing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.6,
+    "average_duration_hours": 0.6,
+    "trend_score": 0.88,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'alert routing' appeared in 1 meetings with 0.6 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "hipaa audit prep",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'hipaa audit prep' appeared in 1 meetings with 0.56 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "evidence management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'evidence management' appeared in 1 meetings with 0.56 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "reporting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'reporting' appeared in 1 meetings with 0.56 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "trust recovery",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'trust recovery' appeared in 1 meetings with 0.56 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sla negotiation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sla negotiation' appeared in 1 meetings with 0.56 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "competitive positioning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.57,
+    "average_duration_hours": 0.57,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'competitive positioning' appeared in 1 meetings with 0.57 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sales strategy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.57,
+    "average_duration_hours": 0.57,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sales strategy' appeared in 1 meetings with 0.57 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident remediation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.57,
+    "average_duration_hours": 0.57,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident remediation' appeared in 1 meetings with 0.57 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sla",
+    "meeting_count": 1,
+    "total_duration_hours": 0.58,
+    "average_duration_hours": 0.58,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sla' appeared in 1 meetings with 0.58 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "cmmc",
+    "meeting_count": 1,
+    "total_duration_hours": 0.58,
+    "average_duration_hours": 0.58,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'cmmc' appeared in 1 meetings with 0.58 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product add-on",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "trend_score": 0.87,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product add-on' appeared in 1 meetings with 0.56 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "design review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.53,
+    "average_duration_hours": 0.53,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'design review' appeared in 1 meetings with 0.53 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "pdf export",
+    "meeting_count": 1,
+    "total_duration_hours": 0.53,
+    "average_duration_hours": 0.53,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'pdf export' appeared in 1 meetings with 0.53 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "performance testing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.53,
+    "average_duration_hours": 0.53,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'performance testing' appeared in 1 meetings with 0.53 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sso configuration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.54,
+    "average_duration_hours": 0.54,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sso configuration' appeared in 1 meetings with 0.54 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "mfa policy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.54,
+    "average_duration_hours": 0.54,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'mfa policy' appeared in 1 meetings with 0.54 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "contractor access controls",
+    "meeting_count": 1,
+    "total_duration_hours": 0.54,
+    "average_duration_hours": 0.54,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'contractor access controls' appeared in 1 meetings with 0.54 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "okta migration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.54,
+    "average_duration_hours": 0.54,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'okta migration' appeared in 1 meetings with 0.54 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "adoption metrics",
+    "meeting_count": 1,
+    "total_duration_hours": 0.52,
+    "average_duration_hours": 0.52,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'adoption metrics' appeared in 1 meetings with 0.52 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "cross-sell",
+    "meeting_count": 1,
+    "total_duration_hours": 0.52,
+    "average_duration_hours": 0.52,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'cross-sell' appeared in 1 meetings with 0.52 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "gdpr roadmap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.52,
+    "average_duration_hours": 0.52,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'gdpr roadmap' appeared in 1 meetings with 0.52 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "customer feedback",
+    "meeting_count": 1,
+    "total_duration_hours": 0.52,
+    "average_duration_hours": 0.52,
+    "trend_score": 0.86,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'customer feedback' appeared in 1 meetings with 0.52 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "infrastructure deployment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.49,
+    "average_duration_hours": 0.49,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'infrastructure deployment' appeared in 1 meetings with 0.49 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "qa and testing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.49,
+    "average_duration_hours": 0.49,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'qa and testing' appeared in 1 meetings with 0.49 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "observability and alerting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.49,
+    "average_duration_hours": 0.49,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'observability and alerting' appeared in 1 meetings with 0.49 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "rollback planning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.49,
+    "average_duration_hours": 0.49,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'rollback planning' appeared in 1 meetings with 0.49 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "quarterly planning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'quarterly planning' appeared in 1 meetings with 0.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incremental backup performance",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incremental backup performance' appeared in 1 meetings with 0.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "restore ux improvement",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'restore ux improvement' appeared in 1 meetings with 0.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "multi-region replication",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'multi-region replication' appeared in 1 meetings with 0.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "canary deployment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'canary deployment' appeared in 1 meetings with 0.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "tech debt",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'tech debt' appeared in 1 meetings with 0.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "data loss",
+    "meeting_count": 1,
+    "total_duration_hours": 0.5,
+    "average_duration_hours": 0.5,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'data loss' appeared in 1 meetings with 0.5 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "documentation gap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.49,
+    "average_duration_hours": 0.49,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'documentation gap' appeared in 1 meetings with 0.49 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "hybrid infrastructure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'hybrid infrastructure' appeared in 1 meetings with 0.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "aws integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "trend_score": 0.85,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'aws integration' appeared in 1 meetings with 0.51 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "shared workstation session management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'shared workstation session management' appeared in 1 meetings with 0.48 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "mfa policy exceptions",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'mfa policy exceptions' appeared in 1 meetings with 0.48 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sso integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sso integration' appeared in 1 meetings with 0.48 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "rbac enhancements",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'rbac enhancements' appeared in 1 meetings with 0.48 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "throughput degradation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'throughput degradation' appeared in 1 meetings with 0.47 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "platform incident",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'platform incident' appeared in 1 meetings with 0.47 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sql server",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sql server' appeared in 1 meetings with 0.47 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "agent update",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'agent update' appeared in 1 meetings with 0.47 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "upsell",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'upsell' appeared in 1 meetings with 0.47 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "technical incident",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'technical incident' appeared in 1 meetings with 0.47 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "outage recovery",
+    "meeting_count": 1,
+    "total_duration_hours": 0.46,
+    "average_duration_hours": 0.46,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'outage recovery' appeared in 1 meetings with 0.46 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident root cause",
+    "meeting_count": 1,
+    "total_duration_hours": 0.46,
+    "average_duration_hours": 0.46,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident root cause' appeared in 1 meetings with 0.46 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "data integrity",
+    "meeting_count": 1,
+    "total_duration_hours": 0.46,
+    "average_duration_hours": 0.46,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'data integrity' appeared in 1 meetings with 0.46 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "post-incident report",
+    "meeting_count": 1,
+    "total_duration_hours": 0.46,
+    "average_duration_hours": 0.46,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'post-incident report' appeared in 1 meetings with 0.46 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "architectural remediation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.46,
+    "average_duration_hours": 0.46,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'architectural remediation' appeared in 1 meetings with 0.46 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "multi-framework coverage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'multi-framework coverage' appeared in 1 meetings with 0.48 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "kafka configuration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'kafka configuration' appeared in 1 meetings with 0.48 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "comply v2 launch",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'comply v2 launch' appeared in 1 meetings with 0.48 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "resource allocation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'resource allocation' appeared in 1 meetings with 0.48 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "timeline risk",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "trend_score": 0.84,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'timeline risk' appeared in 1 meetings with 0.48 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "bug fix",
+    "meeting_count": 1,
+    "total_duration_hours": 0.42,
+    "average_duration_hours": 0.42,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'bug fix' appeared in 1 meetings with 0.42 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "architecture",
+    "meeting_count": 1,
+    "total_duration_hours": 0.42,
+    "average_duration_hours": 0.42,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'architecture' appeared in 1 meetings with 0.42 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "ingestion pipeline",
+    "meeting_count": 1,
+    "total_duration_hours": 0.42,
+    "average_duration_hours": 0.42,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'ingestion pipeline' appeared in 1 meetings with 0.42 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "alert deduplication",
+    "meeting_count": 1,
+    "total_duration_hours": 0.42,
+    "average_duration_hours": 0.42,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'alert deduplication' appeared in 1 meetings with 0.42 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "qa",
+    "meeting_count": 1,
+    "total_duration_hours": 0.42,
+    "average_duration_hours": 0.42,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'qa' appeared in 1 meetings with 0.42 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product release",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product release' appeared in 1 meetings with 0.43 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "upgrade migration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'upgrade migration' appeared in 1 meetings with 0.43 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "pipeline architecture",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'pipeline architecture' appeared in 1 meetings with 0.43 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "single point of failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'single point of failure' appeared in 1 meetings with 0.43 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "ci/cd improvement",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'ci/cd improvement' appeared in 1 meetings with 0.43 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "capacity planning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'capacity planning' appeared in 1 meetings with 0.43 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "estimation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'estimation' appeared in 1 meetings with 0.43 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "comply integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "trend_score": 0.83,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'comply integration' appeared in 1 meetings with 0.43 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "seat overage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'seat overage' appeared in 1 meetings with 0.4 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "migration cleanup",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'migration cleanup' appeared in 1 meetings with 0.4 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "billing adjustment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'billing adjustment' appeared in 1 meetings with 0.4 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "provisioning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'provisioning' appeared in 1 meetings with 0.4 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance automation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'compliance automation' appeared in 1 meetings with 0.39 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "platform integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'platform integration' appeared in 1 meetings with 0.39 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "multi-framework reporting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.41,
+    "average_duration_hours": 0.41,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'multi-framework reporting' appeared in 1 meetings with 0.41 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "detect outage follow-up",
+    "meeting_count": 1,
+    "total_duration_hours": 0.41,
+    "average_duration_hours": 0.41,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'detect outage follow-up' appeared in 1 meetings with 0.41 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "performance degradation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'performance degradation' appeared in 1 meetings with 0.39 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "architecture scalability",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'architecture scalability' appeared in 1 meetings with 0.39 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident risk",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident risk' appeared in 1 meetings with 0.39 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sales alignment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sales alignment' appeared in 1 meetings with 0.39 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "backup infrastructure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'backup infrastructure' appeared in 1 meetings with 0.39 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sso outage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sso outage' appeared in 1 meetings with 0.4 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "identity module regression",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'identity module regression' appeared in 1 meetings with 0.4 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "saml configuration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'saml configuration' appeared in 1 meetings with 0.4 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "patch deployment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "trend_score": 0.82,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'patch deployment' appeared in 1 meetings with 0.4 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product visibility",
+    "meeting_count": 1,
+    "total_duration_hours": 0.36,
+    "average_duration_hours": 0.36,
+    "trend_score": 0.81,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product visibility' appeared in 1 meetings with 0.36 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product migration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.36,
+    "average_duration_hours": 0.36,
+    "trend_score": 0.81,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product migration' appeared in 1 meetings with 0.36 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "outage impact",
+    "meeting_count": 1,
+    "total_duration_hours": 0.36,
+    "average_duration_hours": 0.36,
+    "trend_score": 0.81,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'outage impact' appeared in 1 meetings with 0.36 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "alert misconfiguration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.36,
+    "average_duration_hours": 0.36,
+    "trend_score": 0.81,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'alert misconfiguration' appeared in 1 meetings with 0.36 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "evidence collection",
+    "meeting_count": 1,
+    "total_duration_hours": 0.37,
+    "average_duration_hours": 0.37,
+    "trend_score": 0.81,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'evidence collection' appeared in 1 meetings with 0.37 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "competitive analysis",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'competitive analysis' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product gaps",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product gaps' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance features",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'compliance features' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "pricing pressure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'pricing pressure' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "qa coverage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'qa coverage' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "customer churn",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'customer churn' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "upsell opportunity",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'upsell opportunity' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "ldap sync failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'ldap sync failure' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "ssl certificate",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'ssl certificate' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "active directory",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'active directory' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "granular restore",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'granular restore' appeared in 1 meetings with 0.32 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "rto compliance",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'rto compliance' appeared in 1 meetings with 0.32 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "aws ebs",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'aws ebs' appeared in 1 meetings with 0.32 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "contract renewal",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'contract renewal' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "provisioning sync delay",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'provisioning sync delay' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "identity policy propagation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'identity policy propagation' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "shared cluster performance",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'shared cluster performance' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance requirements",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'compliance requirements' appeared in 1 meetings with 0.34 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "api outage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'api outage' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "healthcare data",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'healthcare data' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "aws s3 connector",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'aws s3 connector' appeared in 1 meetings with 0.32 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "403 error",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic '403 error' appeared in 1 meetings with 0.32 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "iam permissions",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'iam permissions' appeared in 1 meetings with 0.32 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "service control policies",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'service control policies' appeared in 1 meetings with 0.32 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "connector configuration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'connector configuration' appeared in 1 meetings with 0.32 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "threat monitoring failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'threat monitoring failure' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident escalation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident escalation' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "proactive communication failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'proactive communication failure' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "okta integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'okta integration' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "deprovisioning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "trend_score": 0.8,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'deprovisioning' appeared in 1 meetings with 0.35 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "circuit breaker implementation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.31,
+    "average_duration_hours": 0.31,
+    "trend_score": 0.79,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'circuit breaker implementation' appeared in 1 meetings with 0.31 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "monitoring gaps",
+    "meeting_count": 1,
+    "total_duration_hours": 0.31,
+    "average_duration_hours": 0.31,
+    "trend_score": 0.79,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'monitoring gaps' appeared in 1 meetings with 0.31 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "knowledge sharing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.31,
+    "average_duration_hours": 0.31,
+    "trend_score": 0.79,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'knowledge sharing' appeared in 1 meetings with 0.31 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "event ingestion pipeline",
+    "meeting_count": 1,
+    "total_duration_hours": 0.29,
+    "average_duration_hours": 0.29,
+    "trend_score": 0.79,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'event ingestion pipeline' appeared in 1 meetings with 0.29 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "ot/scada monitoring",
+    "meeting_count": 1,
+    "total_duration_hours": 0.29,
+    "average_duration_hours": 0.29,
+    "trend_score": 0.79,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'ot/scada monitoring' appeared in 1 meetings with 0.29 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sla credits",
+    "meeting_count": 1,
+    "total_duration_hours": 0.29,
+    "average_duration_hours": 0.29,
+    "trend_score": 0.79,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sla credits' appeared in 1 meetings with 0.29 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "health checks",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'health checks' appeared in 1 meetings with 0.27 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "chaos engineering",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'chaos engineering' appeared in 1 meetings with 0.27 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "agent version update",
+    "meeting_count": 1,
+    "total_duration_hours": 0.26,
+    "average_duration_hours": 0.26,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'agent version update' appeared in 1 meetings with 0.26 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "notification gap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.26,
+    "average_duration_hours": 0.26,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'notification gap' appeared in 1 meetings with 0.26 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "architecture gap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'architecture gap' appeared in 1 meetings with 0.28 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "regulatory compliance",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'regulatory compliance' appeared in 1 meetings with 0.28 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "infrastructure rebalancing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'infrastructure rebalancing' appeared in 1 meetings with 0.28 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product gap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product gap' appeared in 1 meetings with 0.28 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "billing discrepancy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'billing discrepancy' appeared in 1 meetings with 0.27 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "proration error",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'proration error' appeared in 1 meetings with 0.27 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "license upgrade",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'license upgrade' appeared in 1 meetings with 0.27 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "credit request",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'credit request' appeared in 1 meetings with 0.27 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "product features",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'product features' appeared in 1 meetings with 0.27 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "win-loss analysis",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'win-loss analysis' appeared in 1 meetings with 0.28 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "competitive intelligence",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'competitive intelligence' appeared in 1 meetings with 0.28 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "reliability / outage impact",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'reliability / outage impact' appeared in 1 meetings with 0.28 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "sales process",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'sales process' appeared in 1 meetings with 0.28 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "collateral gaps",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'collateral gaps' appeared in 1 meetings with 0.28 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "q1 review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "trend_score": 0.78,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'q1 review' appeared in 1 meetings with 0.28 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "infrastructure architecture",
+    "meeting_count": 1,
+    "total_duration_hours": 0.22,
+    "average_duration_hours": 0.22,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'infrastructure architecture' appeared in 1 meetings with 0.22 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "custom reporting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'custom reporting' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "compliance frameworks",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'compliance frameworks' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "service credit",
+    "meeting_count": 1,
+    "total_duration_hours": 0.22,
+    "average_duration_hours": 0.22,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'service credit' appeared in 1 meetings with 0.22 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "pdf rendering",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'pdf rendering' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "new release issue",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'new release issue' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "audit deadline",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'audit deadline' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "patch management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'patch management' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "behavioral detection",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'behavioral detection' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "customer retention risk",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'customer retention risk' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "baseline configuration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'baseline configuration' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "mfa failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'mfa failure' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "totp",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'totp' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "okta sso integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'okta sso integration' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "p1 escalation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'p1 escalation' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "user lockout",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'user lockout' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "reliability concern",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "trend_score": 0.77,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'reliability concern' appeared in 1 meetings with 0.23 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "incident follow-up",
+    "meeting_count": 1,
+    "total_duration_hours": 0.21,
+    "average_duration_hours": 0.21,
+    "trend_score": 0.76,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'incident follow-up' appeared in 1 meetings with 0.21 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "invoice overage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.21,
+    "average_duration_hours": 0.21,
+    "trend_score": 0.76,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'invoice overage' appeared in 1 meetings with 0.21 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "backup policy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.21,
+    "average_duration_hours": 0.21,
+    "trend_score": 0.76,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'backup policy' appeared in 1 meetings with 0.21 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "account management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.21,
+    "average_duration_hours": 0.21,
+    "trend_score": 0.76,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'account management' appeared in 1 meetings with 0.21 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "usage monitoring",
+    "meeting_count": 1,
+    "total_duration_hours": 0.21,
+    "average_duration_hours": 0.21,
+    "trend_score": 0.76,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'usage monitoring' appeared in 1 meetings with 0.21 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "service credits",
+    "meeting_count": 1,
+    "total_duration_hours": 0.19,
+    "average_duration_hours": 0.19,
+    "trend_score": 0.76,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'service credits' appeared in 1 meetings with 0.19 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "detect pipeline failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "trend_score": 0.75,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'detect pipeline failure' appeared in 1 meetings with 0.17 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "pci compliance",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "trend_score": 0.75,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'pci compliance' appeared in 1 meetings with 0.17 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "fraud monitoring",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "trend_score": 0.75,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'fraud monitoring' appeared in 1 meetings with 0.17 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "saml certificate rotation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "trend_score": 0.75,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'saml certificate rotation' appeared in 1 meetings with 0.17 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "authentication failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "trend_score": 0.75,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'authentication failure' appeared in 1 meetings with 0.17 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "customer reliability concerns",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "trend_score": 0.75,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'customer reliability concerns' appeared in 1 meetings with 0.17 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "identity federation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "trend_score": 0.75,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'identity federation' appeared in 1 meetings with 0.17 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "custom compliance templates",
+    "meeting_count": 1,
+    "total_duration_hours": 0.15,
+    "average_duration_hours": 0.15,
+    "trend_score": 0.74,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'custom compliance templates' appeared in 1 meetings with 0.15 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  },
+  {
+    "topic": "api integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.15,
+    "average_duration_hours": 0.15,
+    "trend_score": 0.74,
+    "trend_level": "Emerging Trend",
+    "insight": "The topic 'api integration' appeared in 1 meetings with 0.15 total discussion hours, suggesting recurring organizational focus and sustained discussion effort."
+  }
+]

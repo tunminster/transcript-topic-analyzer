@@ -1,0 +1,5810 @@
+[
+  {
+    "topic": "compliance",
+    "meeting_count": 23,
+    "total_duration_hours": 13.85,
+    "average_duration_hours": 0.6,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3D8C1EF16C042F31FAFD",
+        "duration_hours": 0.78,
+        "title": "Aegis / Trailhead Marketplace - Renewal Confirmation"
+      },
+      {
+        "meeting_id": "01KQ0F8AFF3DA34FD4580008",
+        "duration_hours": 0.69,
+        "title": "Aegis / Cobalt Software - Q2 Planning"
+      },
+      {
+        "meeting_id": "01KQ298F2846EFE59B0D70E2",
+        "duration_hours": 0.44,
+        "title": "Competitive Threat Assessment - Post Outage"
+      },
+      {
+        "meeting_id": "01KQA502E222E2A60330237B",
+        "duration_hours": 0.69,
+        "title": "Aegis / Pineridge Systems - Q1 Business Review"
+      },
+      {
+        "meeting_id": "01KQ45F6F7349D0A620571F1",
+        "duration_hours": 0.35,
+        "title": "Aegis / Brightpath Commerce - Competitive Evaluation"
+      },
+      {
+        "meeting_id": "01KQ1DCC80852AE384C898C9",
+        "duration_hours": 0.75,
+        "title": "Aegis / Quantum Edge - Renewal Concerns"
+      },
+      {
+        "meeting_id": "01KQC1267BEB344076DD7656",
+        "duration_hours": 0.59,
+        "title": "Aegis / Ironclad Financial - Account Recovery Check-in"
+      },
+      {
+        "meeting_id": "01KQ2217B066855A3B7814CB",
+        "duration_hours": 0.72,
+        "title": "Aegis / Meridian Capital - Service Reliability Discussion"
+      },
+      {
+        "meeting_id": "01KQ4D01DCB15C69672AB5AF",
+        "duration_hours": 0.71,
+        "title": "Aegis / Clearwater Medical - Comply v2 Deployment Kickoff"
+      },
+      {
+        "meeting_id": "01KQD4D9DEBA2D55AC2AA9F5",
+        "duration_hours": 0.47,
+        "title": "Aegis / Keystone Health - Renewal Planning"
+      },
+      {
+        "meeting_id": "01KQFEEFFF8E80B0DFD10880",
+        "duration_hours": 0.67,
+        "title": "SOC 2 Type II - Final Review"
+      },
+      {
+        "meeting_id": "01KQ45C0AD36B351A3571940",
+        "duration_hours": 0.84,
+        "title": "Aegis / Silverline Brands - Comply v2 Early Access Demo"
+      },
+      {
+        "meeting_id": "01KQD199788883B6F18C81E8",
+        "duration_hours": 0.49,
+        "title": "Aegis / Atlas Precision - Annual Review & Renewal"
+      },
+      {
+        "meeting_id": "01KQ560FF1570C5E7F71D752",
+        "duration_hours": 0.76,
+        "title": "Aegis / Coastal Living Co - Protect Module Expansion"
+      },
+      {
+        "meeting_id": "01KQ351E141926AB7CAB668D",
+        "duration_hours": 0.8,
+        "title": "Aegis / Northstar Pharma - Urgent: Detect Outage Impact"
+      },
+      {
+        "meeting_id": "01KQ5F364545B542671FF9CE",
+        "duration_hours": 0.35,
+        "title": "Support Case #3546 - Meridian Capital SCIM Provisioning Request"
+      },
+      {
+        "meeting_id": "01KQA0F0BE68E74D66EB4171",
+        "duration_hours": 0.57,
+        "title": "Competitive Response Strategy"
+      },
+      {
+        "meeting_id": "01KQBB7C4D4789DB2F3DA9C2",
+        "duration_hours": 0.49,
+        "title": "Support Case #1750 - Vanta Health Systems SIEM Connector Issue"
+      },
+      {
+        "meeting_id": "01KQ94C2B8B9B4668F3D3491",
+        "duration_hours": 0.29,
+        "title": "Support Case #6573 - Ridgeline Logistics Detect Data Gaps"
+      },
+      {
+        "meeting_id": "01KQ4D71CDFB1045A2458216",
+        "duration_hours": 0.66,
+        "title": "Aegis / Bridgeport Health - Renewal Finalization"
+      },
+      {
+        "meeting_id": "01KQ41FB5CCFD9EA583FB020",
+        "duration_hours": 0.6,
+        "title": "Aegis / Harborview Banking - Threat Detection Tuning"
+      },
+      {
+        "meeting_id": "01KQ45C76AF3AEA6B3EA6697",
+        "duration_hours": 0.58,
+        "title": "Aegis / Steelpoint Manufacturing - Contract Review"
+      },
+      {
+        "meeting_id": "01KQ1DC6CA536DE1B31ED8F5",
+        "duration_hours": 0.56,
+        "title": "Aegis / Atlas Precision - Contract Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "compliance reporting",
+    "meeting_count": 19,
+    "total_duration_hours": 11.42,
+    "average_duration_hours": 0.6,
+    "meetings": [
+      {
+        "meeting_id": "01KQ8D9A06510DD623EFB1A6",
+        "duration_hours": 0.8,
+        "title": "Aegis / Pinnacle Insurance - Detect Roadmap Review"
+      },
+      {
+        "meeting_id": "01KQ68FB3E9E60C4477CDAB4",
+        "duration_hours": 0.49,
+        "title": "Comply v2 - GA Deployment Plan"
+      },
+      {
+        "meeting_id": "01KQ3BD8DEEBC7FECD107F0F",
+        "duration_hours": 0.82,
+        "title": "Aegis / Blackridge Investments - HIPAA Compliance Review"
+      },
+      {
+        "meeting_id": "01KQB3B16F255B65F39597D0",
+        "duration_hours": 0.53,
+        "title": "Comply v2 - Design Review"
+      },
+      {
+        "meeting_id": "01KQ410FB7E434BA3F99EE7D",
+        "duration_hours": 0.81,
+        "title": "Aegis / Axiom Labs - Multi-Year Renewal"
+      },
+      {
+        "meeting_id": "01KQ56786DD1E8A1BF174FDD",
+        "duration_hours": 0.43,
+        "title": "Support Case #1993 - Forge Industries Comply v2 Early Access Question"
+      },
+      {
+        "meeting_id": "01KQ1DE954A807A5D2653175",
+        "duration_hours": 0.66,
+        "title": "Comply v2 - Launch Readiness Review"
+      },
+      {
+        "meeting_id": "01KQ9BCA1794C9472726FFAD",
+        "duration_hours": 0.52,
+        "title": "Comply v2 - Adoption Metrics Review"
+      },
+      {
+        "meeting_id": "01KQ6CAA850EAFDC48B52846",
+        "duration_hours": 0.56,
+        "title": "Aegis / Ironworks Corp - Vendor Comparison Discussion"
+      },
+      {
+        "meeting_id": "01KQ5AFAE8264DDC0ED2AE7F",
+        "duration_hours": 0.59,
+        "title": "Aegis / Crestline Wealth - Identity Module Deployment"
+      },
+      {
+        "meeting_id": "01KQ7B802912366FC0A24D4F",
+        "duration_hours": 0.81,
+        "title": "All Hands - April Update"
+      },
+      {
+        "meeting_id": "01KQFFC0F889AE8CFEE7A00D",
+        "duration_hours": 0.9,
+        "title": "Aegis / Blackridge Investments - Renewal Discussion"
+      },
+      {
+        "meeting_id": "01KQ7FA71CF70FAFEE4B6251",
+        "duration_hours": 0.56,
+        "title": "Aegis / Nova Retail Group - Renewal Discussion"
+      },
+      {
+        "meeting_id": "01KQB632F1ADC378C42F2C03",
+        "duration_hours": 0.27,
+        "title": "Support Case #7570 - Silverline Brands Comply v2 License Upgrade"
+      },
+      {
+        "meeting_id": "01KQ38FE02AEE5AA5157F042",
+        "duration_hours": 0.23,
+        "title": "Support Case #3296 - Pinnacle Insurance Comply v2 Report Formatting Issue"
+      },
+      {
+        "meeting_id": "01KQ56AA6B60801ABC01AB1C",
+        "duration_hours": 0.36,
+        "title": "Support Case #8179 - Clearwater Medical Overage Charges Dispute"
+      },
+      {
+        "meeting_id": "01KQCF9872BF130D33B1B5EC",
+        "duration_hours": 0.69,
+        "title": "Comply v2 - Launch Day Checklist"
+      },
+      {
+        "meeting_id": "01KQ0DFE299AC7A74E8022CA",
+        "duration_hours": 0.48,
+        "title": "Aegis / Redwood Clinical - ISO 27001 Preparation"
+      },
+      {
+        "meeting_id": "01KQ54917E3931712516916D",
+        "duration_hours": 0.91,
+        "title": "Aegis / Nimbus Platform - Comply v2 Preview"
+      }
+    ]
+  },
+  {
+    "topic": "renewal",
+    "meeting_count": 17,
+    "total_duration_hours": 11.5,
+    "average_duration_hours": 0.68,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5A966832A146DA4B7D41",
+        "duration_hours": 0.88,
+        "title": "Aegis / Summit Trust - Platform Concerns Discussion"
+      },
+      {
+        "meeting_id": "01KQ3D8C1EF16C042F31FAFD",
+        "duration_hours": 0.78,
+        "title": "Aegis / Trailhead Marketplace - Renewal Confirmation"
+      },
+      {
+        "meeting_id": "01KQ0F8AFF3DA34FD4580008",
+        "duration_hours": 0.69,
+        "title": "Aegis / Cobalt Software - Q2 Planning"
+      },
+      {
+        "meeting_id": "01KQA502E222E2A60330237B",
+        "duration_hours": 0.69,
+        "title": "Aegis / Pineridge Systems - Q1 Business Review"
+      },
+      {
+        "meeting_id": "01KQ410FB7E434BA3F99EE7D",
+        "duration_hours": 0.81,
+        "title": "Aegis / Axiom Labs - Multi-Year Renewal"
+      },
+      {
+        "meeting_id": "01KQ1DCC80852AE384C898C9",
+        "duration_hours": 0.75,
+        "title": "Aegis / Quantum Edge - Renewal Concerns"
+      },
+      {
+        "meeting_id": "01KQCA6EA8B603EBB6C9FE34",
+        "duration_hours": 0.48,
+        "title": "Aegis / Ridgeline Logistics - Identity Roadmap Discussion"
+      },
+      {
+        "meeting_id": "01KQC1267BEB344076DD7656",
+        "duration_hours": 0.59,
+        "title": "Aegis / Ironclad Financial - Account Recovery Check-in"
+      },
+      {
+        "meeting_id": "01KQAEA50436D047BC39CFC7",
+        "duration_hours": 0.81,
+        "title": "Aegis / Crestline Wealth - Account Review"
+      },
+      {
+        "meeting_id": "01KQD4D9DEBA2D55AC2AA9F5",
+        "duration_hours": 0.47,
+        "title": "Aegis / Keystone Health - Renewal Planning"
+      },
+      {
+        "meeting_id": "01KQFFC0F889AE8CFEE7A00D",
+        "duration_hours": 0.9,
+        "title": "Aegis / Blackridge Investments - Renewal Discussion"
+      },
+      {
+        "meeting_id": "01KQ7FA71CF70FAFEE4B6251",
+        "duration_hours": 0.56,
+        "title": "Aegis / Nova Retail Group - Renewal Discussion"
+      },
+      {
+        "meeting_id": "01KQD199788883B6F18C81E8",
+        "duration_hours": 0.49,
+        "title": "Aegis / Atlas Precision - Annual Review & Renewal"
+      },
+      {
+        "meeting_id": "01KQ351E141926AB7CAB668D",
+        "duration_hours": 0.8,
+        "title": "Aegis / Northstar Pharma - Urgent: Detect Outage Impact"
+      },
+      {
+        "meeting_id": "01KQ4D71CDFB1045A2458216",
+        "duration_hours": 0.66,
+        "title": "Aegis / Bridgeport Health - Renewal Finalization"
+      },
+      {
+        "meeting_id": "01KQ45C76AF3AEA6B3EA6697",
+        "duration_hours": 0.58,
+        "title": "Aegis / Steelpoint Manufacturing - Contract Review"
+      },
+      {
+        "meeting_id": "01KQ1DC6CA536DE1B31ED8F5",
+        "duration_hours": 0.56,
+        "title": "Aegis / Atlas Precision - Contract Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "churn risk",
+    "meeting_count": 14,
+    "total_duration_hours": 6.51,
+    "average_duration_hours": 0.46,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5A966832A146DA4B7D41",
+        "duration_hours": 0.88,
+        "title": "Aegis / Summit Trust - Platform Concerns Discussion"
+      },
+      {
+        "meeting_id": "01KQ46A9DE0AECB006D897A0",
+        "duration_hours": 0.28,
+        "title": "Detect Outage - Escalation Bridge"
+      },
+      {
+        "meeting_id": "01KQ88B8EAEAA819C26CCBE7",
+        "duration_hours": 0.22,
+        "title": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance"
+      },
+      {
+        "meeting_id": "01KQ56D878454E5783DC6D94",
+        "duration_hours": 0.21,
+        "title": "Support Case #3536 - Stratos Cloud LogVault Integration Timeout"
+      },
+      {
+        "meeting_id": "01KQ2331EFD78BF3B1CAB747",
+        "duration_hours": 0.8,
+        "title": "Detect Outage - Customer Impact Assessment"
+      },
+      {
+        "meeting_id": "01KQ6A5CEAAFFBE3B0099E75",
+        "duration_hours": 0.35,
+        "title": "Support Case #6539 - Steelpoint Manufacturing LDAP Sync Failures"
+      },
+      {
+        "meeting_id": "01KQ7BF0D56037FF89DC89B6",
+        "duration_hours": 0.17,
+        "title": "Support Case #3266 - Trailhead Marketplace Detect Alerts Not Firing"
+      },
+      {
+        "meeting_id": "01KQ8C5A044F54EE1774D53C",
+        "duration_hours": 0.6,
+        "title": "Aegis / Helix Data - Post-Incident Review"
+      },
+      {
+        "meeting_id": "01KQEDB92E33CF9945A7F71B",
+        "duration_hours": 0.22,
+        "title": "URGENT: Cobalt Software - Aegis Detect Dashboard Down"
+      },
+      {
+        "meeting_id": "01KQ45F6F7349D0A620571F1",
+        "duration_hours": 0.35,
+        "title": "Aegis / Brightpath Commerce - Competitive Evaluation"
+      },
+      {
+        "meeting_id": "01KQ2217B066855A3B7814CB",
+        "duration_hours": 0.72,
+        "title": "Aegis / Meridian Capital - Service Reliability Discussion"
+      },
+      {
+        "meeting_id": "01KQ2D93184912F0147315E7",
+        "duration_hours": 0.35,
+        "title": "URGENT: Blackridge Investments - Complete Loss of Threat Visibility"
+      },
+      {
+        "meeting_id": "01KQ7FA71CF70FAFEE4B6251",
+        "duration_hours": 0.56,
+        "title": "Aegis / Nova Retail Group - Renewal Discussion"
+      },
+      {
+        "meeting_id": "01KQ351E141926AB7CAB668D",
+        "duration_hours": 0.8,
+        "title": "Aegis / Northstar Pharma - Urgent: Detect Outage Impact"
+      }
+    ]
+  },
+  {
+    "topic": "onboarding",
+    "meeting_count": 9,
+    "total_duration_hours": 5.76,
+    "average_duration_hours": 0.64,
+    "meetings": [
+      {
+        "meeting_id": "01KQ77F2867FC54E13A8C495",
+        "duration_hours": 0.76,
+        "title": "Aegis / Brightpath Commerce - Detect Module Deployment"
+      },
+      {
+        "meeting_id": "01KQC3A2EBC501837E973B16",
+        "duration_hours": 0.54,
+        "title": "Aegis / Frostbyte AI - Identity Module Setup"
+      },
+      {
+        "meeting_id": "01KQA1AFDC1306A000B0C7D9",
+        "duration_hours": 0.72,
+        "title": "Aegis / Vanta Health Systems - Backup Strategy Workshop"
+      },
+      {
+        "meeting_id": "01KQ4D01DCB15C69672AB5AF",
+        "duration_hours": 0.71,
+        "title": "Aegis / Clearwater Medical - Comply v2 Deployment Kickoff"
+      },
+      {
+        "meeting_id": "01KQ560FF1570C5E7F71D752",
+        "duration_hours": 0.76,
+        "title": "Aegis / Coastal Living Co - Protect Module Expansion"
+      },
+      {
+        "meeting_id": "01KQ9BB82FD97C9607D57E90",
+        "duration_hours": 0.51,
+        "title": "Aegis / Coastal Living Co - Onboarding Kickoff"
+      },
+      {
+        "meeting_id": "01KQ0DFE299AC7A74E8022CA",
+        "duration_hours": 0.48,
+        "title": "Aegis / Redwood Clinical - ISO 27001 Preparation"
+      },
+      {
+        "meeting_id": "01KQAFB8DBF6E1E2FDEF0B75",
+        "duration_hours": 0.37,
+        "title": "Aegis / Maplewood Goods - SOC 2 Prep Review"
+      },
+      {
+        "meeting_id": "01KQ54917E3931712516916D",
+        "duration_hours": 0.91,
+        "title": "Aegis / Nimbus Platform - Comply v2 Preview"
+      }
+    ]
+  },
+  {
+    "topic": "incident response",
+    "meeting_count": 8,
+    "total_duration_hours": 4.12,
+    "average_duration_hours": 0.52,
+    "meetings": [
+      {
+        "meeting_id": "01KQ46A9DE0AECB006D897A0",
+        "duration_hours": 0.28,
+        "title": "Detect Outage - Escalation Bridge"
+      },
+      {
+        "meeting_id": "01KQF9600A904ADE8605B3F0",
+        "duration_hours": 0.31,
+        "title": "Detect Team - Reliability Sprint Retro"
+      },
+      {
+        "meeting_id": "01KQEDB92E33CF9945A7F71B",
+        "duration_hours": 0.22,
+        "title": "URGENT: Cobalt Software - Aegis Detect Dashboard Down"
+      },
+      {
+        "meeting_id": "01KQFEEFFF8E80B0DFD10880",
+        "duration_hours": 0.67,
+        "title": "SOC 2 Type II - Final Review"
+      },
+      {
+        "meeting_id": "01KQ445B1B5B890316C9E300",
+        "duration_hours": 0.75,
+        "title": "Weekly Engineering Standup"
+      },
+      {
+        "meeting_id": "01KQ38C4101D6774F2F02331",
+        "duration_hours": 0.5,
+        "title": "INCIDENT: Detect Pipeline Failure - War Room"
+      },
+      {
+        "meeting_id": "01KQ03B0303900521BB089CA",
+        "duration_hours": 0.59,
+        "title": "Detect Outage - Remediation Plan Review"
+      },
+      {
+        "meeting_id": "01KQ351E141926AB7CAB668D",
+        "duration_hours": 0.8,
+        "title": "Aegis / Northstar Pharma - Urgent: Detect Outage Impact"
+      }
+    ]
+  },
+  {
+    "topic": "outage",
+    "meeting_count": 8,
+    "total_duration_hours": 4.82,
+    "average_duration_hours": 0.6,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0F8AFF3DA34FD4580008",
+        "duration_hours": 0.69,
+        "title": "Aegis / Cobalt Software - Q2 Planning"
+      },
+      {
+        "meeting_id": "01KQEDB92E33CF9945A7F71B",
+        "duration_hours": 0.22,
+        "title": "URGENT: Cobalt Software - Aegis Detect Dashboard Down"
+      },
+      {
+        "meeting_id": "01KQ1DCC80852AE384C898C9",
+        "duration_hours": 0.75,
+        "title": "Aegis / Quantum Edge - Renewal Concerns"
+      },
+      {
+        "meeting_id": "01KQ2217B066855A3B7814CB",
+        "duration_hours": 0.72,
+        "title": "Aegis / Meridian Capital - Service Reliability Discussion"
+      },
+      {
+        "meeting_id": "01KQ6CAA850EAFDC48B52846",
+        "duration_hours": 0.56,
+        "title": "Aegis / Ironworks Corp - Vendor Comparison Discussion"
+      },
+      {
+        "meeting_id": "01KQ38C4101D6774F2F02331",
+        "duration_hours": 0.5,
+        "title": "INCIDENT: Detect Pipeline Failure - War Room"
+      },
+      {
+        "meeting_id": "01KQ351E141926AB7CAB668D",
+        "duration_hours": 0.8,
+        "title": "Aegis / Northstar Pharma - Urgent: Detect Outage Impact"
+      },
+      {
+        "meeting_id": "01KQ45C76AF3AEA6B3EA6697",
+        "duration_hours": 0.58,
+        "title": "Aegis / Steelpoint Manufacturing - Contract Review"
+      }
+    ]
+  },
+  {
+    "topic": "product launch",
+    "meeting_count": 7,
+    "total_duration_hours": 3.64,
+    "average_duration_hours": 0.52,
+    "meetings": [
+      {
+        "meeting_id": "01KQADF3D76E82BF8BA19AF2",
+        "duration_hours": 0.34,
+        "title": "All Hands - February Wrap"
+      },
+      {
+        "meeting_id": "01KQ298F2846EFE59B0D70E2",
+        "duration_hours": 0.44,
+        "title": "Competitive Threat Assessment - Post Outage"
+      },
+      {
+        "meeting_id": "01KQ68FB3E9E60C4477CDAB4",
+        "duration_hours": 0.49,
+        "title": "Comply v2 - GA Deployment Plan"
+      },
+      {
+        "meeting_id": "01KQ9BCA1794C9472726FFAD",
+        "duration_hours": 0.52,
+        "title": "Comply v2 - Adoption Metrics Review"
+      },
+      {
+        "meeting_id": "01KQ7B802912366FC0A24D4F",
+        "duration_hours": 0.81,
+        "title": "All Hands - April Update"
+      },
+      {
+        "meeting_id": "01KQD4D9DEBA2D55AC2AA9F5",
+        "duration_hours": 0.47,
+        "title": "Aegis / Keystone Health - Renewal Planning"
+      },
+      {
+        "meeting_id": "01KQA0F0BE68E74D66EB4171",
+        "duration_hours": 0.57,
+        "title": "Competitive Response Strategy"
+      }
+    ]
+  },
+  {
+    "topic": "incident communication",
+    "meeting_count": 7,
+    "total_duration_hours": 2.86,
+    "average_duration_hours": 0.41,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2331EFD78BF3B1CAB747",
+        "duration_hours": 0.8,
+        "title": "Detect Outage - Customer Impact Assessment"
+      },
+      {
+        "meeting_id": "01KQ7BF0D56037FF89DC89B6",
+        "duration_hours": 0.17,
+        "title": "Support Case #3266 - Trailhead Marketplace Detect Alerts Not Firing"
+      },
+      {
+        "meeting_id": "01KQ325BDEDEE927D2970775",
+        "duration_hours": 0.19,
+        "title": "Support Case #5889 - Ridgeline Logistics Detect Latency Issues"
+      },
+      {
+        "meeting_id": "01KQDD5172176D02DB51360A",
+        "duration_hours": 0.35,
+        "title": "Support Case #3286 - Vanta Health Systems API Integration Error"
+      },
+      {
+        "meeting_id": "01KQ2217B066855A3B7814CB",
+        "duration_hours": 0.72,
+        "title": "Aegis / Meridian Capital - Service Reliability Discussion"
+      },
+      {
+        "meeting_id": "01KQEDE682B4A8D67C657CF1",
+        "duration_hours": 0.23,
+        "title": "Support Case #3103 - Silverline Brands Detect False Positives After Patch"
+      },
+      {
+        "meeting_id": "01KQADC32D89E2B76B698E84",
+        "duration_hours": 0.4,
+        "title": "Support Case #6635 - Nova Retail Group SSO Login Failures"
+      }
+    ]
+  },
+  {
+    "topic": "platform outage",
+    "meeting_count": 6,
+    "total_duration_hours": 2.21,
+    "average_duration_hours": 0.37,
+    "meetings": [
+      {
+        "meeting_id": "01KQ88B8EAEAA819C26CCBE7",
+        "duration_hours": 0.22,
+        "title": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance"
+      },
+      {
+        "meeting_id": "01KQ298F2846EFE59B0D70E2",
+        "duration_hours": 0.44,
+        "title": "Competitive Threat Assessment - Post Outage"
+      },
+      {
+        "meeting_id": "01KQ7BF0D56037FF89DC89B6",
+        "duration_hours": 0.17,
+        "title": "Support Case #3266 - Trailhead Marketplace Detect Alerts Not Firing"
+      },
+      {
+        "meeting_id": "01KQ410FB7E434BA3F99EE7D",
+        "duration_hours": 0.81,
+        "title": "Aegis / Axiom Labs - Multi-Year Renewal"
+      },
+      {
+        "meeting_id": "01KQBBF753B44DE677670E6D",
+        "duration_hours": 0.28,
+        "title": "Support Case #6147 - Summit Trust Detect Alert Delays"
+      },
+      {
+        "meeting_id": "01KQ94C2B8B9B4668F3D3491",
+        "duration_hours": 0.29,
+        "title": "Support Case #6573 - Ridgeline Logistics Detect Data Gaps"
+      }
+    ]
+  },
+  {
+    "topic": "feature request",
+    "meeting_count": 6,
+    "total_duration_hours": 2.57,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ92EA85FE4C537400227D",
+        "duration_hours": 0.15,
+        "title": "Support Case #8811 - Blackridge Investments Custom Compliance Template"
+      },
+      {
+        "meeting_id": "01KQ25D8AED944B5D2A9FF60",
+        "duration_hours": 0.32,
+        "title": "Support Case #1514 - Meridian Capital Granular Restore Request"
+      },
+      {
+        "meeting_id": "01KQCA6EA8B603EBB6C9FE34",
+        "duration_hours": 0.48,
+        "title": "Aegis / Ridgeline Logistics - Identity Roadmap Discussion"
+      },
+      {
+        "meeting_id": "01KQ56786DD1E8A1BF174FDD",
+        "duration_hours": 0.43,
+        "title": "Support Case #1993 - Forge Industries Comply v2 Early Access Question"
+      },
+      {
+        "meeting_id": "01KQ45C0AD36B351A3571940",
+        "duration_hours": 0.84,
+        "title": "Aegis / Silverline Brands - Comply v2 Early Access Demo"
+      },
+      {
+        "meeting_id": "01KQ5F364545B542671FF9CE",
+        "duration_hours": 0.35,
+        "title": "Support Case #3546 - Meridian Capital SCIM Provisioning Request"
+      }
+    ]
+  },
+  {
+    "topic": "service outage",
+    "meeting_count": 5,
+    "total_duration_hours": 2.12,
+    "average_duration_hours": 0.42,
+    "meetings": [
+      {
+        "meeting_id": "01KQ46A9DE0AECB006D897A0",
+        "duration_hours": 0.28,
+        "title": "Detect Outage - Escalation Bridge"
+      },
+      {
+        "meeting_id": "01KQ2D93184912F0147315E7",
+        "duration_hours": 0.35,
+        "title": "URGENT: Blackridge Investments - Complete Loss of Threat Visibility"
+      },
+      {
+        "meeting_id": "01KQ7FA71CF70FAFEE4B6251",
+        "duration_hours": 0.56,
+        "title": "Aegis / Nova Retail Group - Renewal Discussion"
+      },
+      {
+        "meeting_id": "01KQ5EC1665DCFD7A6B62A59",
+        "duration_hours": 0.17,
+        "title": "Support Case #8749 - Coastal Living Co SAML Certificate Rotation Bug"
+      },
+      {
+        "meeting_id": "01KQ764171AC27A3A94DC695",
+        "duration_hours": 0.76,
+        "title": "Detect Reliability - 30-Day Review"
+      }
+    ]
+  },
+  {
+    "topic": "pricing",
+    "meeting_count": 5,
+    "total_duration_hours": 3.72,
+    "average_duration_hours": 0.74,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3D8C1EF16C042F31FAFD",
+        "duration_hours": 0.78,
+        "title": "Aegis / Trailhead Marketplace - Renewal Confirmation"
+      },
+      {
+        "meeting_id": "01KQ0F8AFF3DA34FD4580008",
+        "duration_hours": 0.69,
+        "title": "Aegis / Cobalt Software - Q2 Planning"
+      },
+      {
+        "meeting_id": "01KQA502E222E2A60330237B",
+        "duration_hours": 0.69,
+        "title": "Aegis / Pineridge Systems - Q1 Business Review"
+      },
+      {
+        "meeting_id": "01KQ1DCC80852AE384C898C9",
+        "duration_hours": 0.75,
+        "title": "Aegis / Quantum Edge - Renewal Concerns"
+      },
+      {
+        "meeting_id": "01KQAEA50436D047BC39CFC7",
+        "duration_hours": 0.81,
+        "title": "Aegis / Crestline Wealth - Account Review"
+      }
+    ]
+  },
+  {
+    "topic": "product roadmap",
+    "meeting_count": 5,
+    "total_duration_hours": 2.74,
+    "average_duration_hours": 0.55,
+    "meetings": [
+      {
+        "meeting_id": "01KQ8D9A06510DD623EFB1A6",
+        "duration_hours": 0.8,
+        "title": "Aegis / Pinnacle Insurance - Detect Roadmap Review"
+      },
+      {
+        "meeting_id": "01KQ85D10E82A26A8F754FB8",
+        "duration_hours": 0.56,
+        "title": "Aegis / Bridgeport Health - Compliance Review"
+      },
+      {
+        "meeting_id": "01KQ65D43540846FA994B6C4",
+        "duration_hours": 0.66,
+        "title": "Aegis / Frostbyte AI - Product Feedback"
+      },
+      {
+        "meeting_id": "01KQ9A6BE09D73A9BB5798C7",
+        "duration_hours": 0.23,
+        "title": "Support Case #3615 - Nimbus Platform Custom Report Request"
+      },
+      {
+        "meeting_id": "01KQD199788883B6F18C81E8",
+        "duration_hours": 0.49,
+        "title": "Aegis / Atlas Precision - Annual Review & Renewal"
+      }
+    ]
+  },
+  {
+    "topic": "sprint planning",
+    "meeting_count": 5,
+    "total_duration_hours": 2.42,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5BB8521F99E55470206E",
+        "duration_hours": 0.42,
+        "title": "Detect Team - Sprint Planning"
+      },
+      {
+        "meeting_id": "01KQ4EE836687F95080D92AB",
+        "duration_hours": 0.43,
+        "title": "Detect Team - Sprint Planning"
+      },
+      {
+        "meeting_id": "01KQ3F90FF9EBC3DB3632514",
+        "duration_hours": 0.43,
+        "title": "Identity Team - Sprint Retro"
+      },
+      {
+        "meeting_id": "01KQ4D504CE09A8F6ECA1F5A",
+        "duration_hours": 0.66,
+        "title": "Product Sync - Identity Roadmap"
+      },
+      {
+        "meeting_id": "01KQ0CAE7F064EC93F0540CA",
+        "duration_hours": 0.48,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "multi-framework support",
+    "meeting_count": 5,
+    "total_duration_hours": 3.4,
+    "average_duration_hours": 0.68,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3BD8DEEBC7FECD107F0F",
+        "duration_hours": 0.82,
+        "title": "Aegis / Blackridge Investments - HIPAA Compliance Review"
+      },
+      {
+        "meeting_id": "01KQB3B16F255B65F39597D0",
+        "duration_hours": 0.53,
+        "title": "Comply v2 - Design Review"
+      },
+      {
+        "meeting_id": "01KQ56786DD1E8A1BF174FDD",
+        "duration_hours": 0.43,
+        "title": "Support Case #1993 - Forge Industries Comply v2 Early Access Question"
+      },
+      {
+        "meeting_id": "01KQ4D01DCB15C69672AB5AF",
+        "duration_hours": 0.71,
+        "title": "Aegis / Clearwater Medical - Comply v2 Deployment Kickoff"
+      },
+      {
+        "meeting_id": "01KQ54917E3931712516916D",
+        "duration_hours": 0.91,
+        "title": "Aegis / Nimbus Platform - Comply v2 Preview"
+      }
+    ]
+  },
+  {
+    "topic": "outage post-mortem",
+    "meeting_count": 5,
+    "total_duration_hours": 2.71,
+    "average_duration_hours": 0.54,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3CE40428CCC5FF433FFC",
+        "duration_hours": 0.36,
+        "title": "Detect Outage - Post-Incident Review"
+      },
+      {
+        "meeting_id": "01KQ8C5A044F54EE1774D53C",
+        "duration_hours": 0.6,
+        "title": "Aegis / Helix Data - Post-Incident Review"
+      },
+      {
+        "meeting_id": "01KQ45F6F7349D0A620571F1",
+        "duration_hours": 0.35,
+        "title": "Aegis / Brightpath Commerce - Competitive Evaluation"
+      },
+      {
+        "meeting_id": "01KQC1267BEB344076DD7656",
+        "duration_hours": 0.59,
+        "title": "Aegis / Ironclad Financial - Account Recovery Check-in"
+      },
+      {
+        "meeting_id": "01KQ7B802912366FC0A24D4F",
+        "duration_hours": 0.81,
+        "title": "All Hands - April Update"
+      }
+    ]
+  },
+  {
+    "topic": "identity management",
+    "meeting_count": 5,
+    "total_duration_hours": 2.57,
+    "average_duration_hours": 0.51,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0C1280EDA4E70AAD7C35",
+        "duration_hours": 0.4,
+        "title": "Support Case #9279 - Summit Trust Billing Inquiry"
+      },
+      {
+        "meeting_id": "01KQFFC0F889AE8CFEE7A00D",
+        "duration_hours": 0.9,
+        "title": "Aegis / Blackridge Investments - Renewal Discussion"
+      },
+      {
+        "meeting_id": "01KQD199788883B6F18C81E8",
+        "duration_hours": 0.49,
+        "title": "Aegis / Atlas Precision - Annual Review & Renewal"
+      },
+      {
+        "meeting_id": "01KQ5F364545B542671FF9CE",
+        "duration_hours": 0.35,
+        "title": "Support Case #3546 - Meridian Capital SCIM Provisioning Request"
+      },
+      {
+        "meeting_id": "01KQ3F90FF9EBC3DB3632514",
+        "duration_hours": 0.43,
+        "title": "Identity Team - Sprint Retro"
+      }
+    ]
+  },
+  {
+    "topic": "incident review",
+    "meeting_count": 4,
+    "total_duration_hours": 2.22,
+    "average_duration_hours": 0.56,
+    "meetings": [
+      {
+        "meeting_id": "01KQE110900B8A65D80AE694",
+        "duration_hours": 0.27,
+        "title": "Detect Outage - Root Cause Analysis"
+      },
+      {
+        "meeting_id": "01KQ8D9A06510DD623EFB1A6",
+        "duration_hours": 0.8,
+        "title": "Aegis / Pinnacle Insurance - Detect Roadmap Review"
+      },
+      {
+        "meeting_id": "01KQD199788883B6F18C81E8",
+        "duration_hours": 0.49,
+        "title": "Aegis / Atlas Precision - Annual Review & Renewal"
+      },
+      {
+        "meeting_id": "01KQ4D71CDFB1045A2458216",
+        "duration_hours": 0.66,
+        "title": "Aegis / Bridgeport Health - Renewal Finalization"
+      }
+    ]
+  },
+  {
+    "topic": "infrastructure reliability",
+    "meeting_count": 4,
+    "total_duration_hours": 1.94,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQE110900B8A65D80AE694",
+        "duration_hours": 0.27,
+        "title": "Detect Outage - Root Cause Analysis"
+      },
+      {
+        "meeting_id": "01KQ3CE40428CCC5FF433FFC",
+        "duration_hours": 0.36,
+        "title": "Detect Outage - Post-Incident Review"
+      },
+      {
+        "meeting_id": "01KQ2217B066855A3B7814CB",
+        "duration_hours": 0.72,
+        "title": "Aegis / Meridian Capital - Service Reliability Discussion"
+      },
+      {
+        "meeting_id": "01KQ03B0303900521BB089CA",
+        "duration_hours": 0.59,
+        "title": "Detect Outage - Remediation Plan Review"
+      }
+    ]
+  },
+  {
+    "topic": "technical issue",
+    "meeting_count": 4,
+    "total_duration_hours": 1.3,
+    "average_duration_hours": 0.33,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1A6B7E81B06F4A13B60D",
+        "duration_hours": 0.26,
+        "title": "Support Case #6977 - Brightpath Commerce Slow Backup Performance"
+      },
+      {
+        "meeting_id": "01KQ56D878454E5783DC6D94",
+        "duration_hours": 0.21,
+        "title": "Support Case #3536 - Stratos Cloud LogVault Integration Timeout"
+      },
+      {
+        "meeting_id": "01KQADF3D76E82BF8BA19AF2",
+        "duration_hours": 0.34,
+        "title": "All Hands - February Wrap"
+      },
+      {
+        "meeting_id": "01KQBB7C4D4789DB2F3DA9C2",
+        "duration_hours": 0.49,
+        "title": "Support Case #1750 - Vanta Health Systems SIEM Connector Issue"
+      }
+    ]
+  },
+  {
+    "topic": "pci dss",
+    "meeting_count": 4,
+    "total_duration_hours": 2.9,
+    "average_duration_hours": 0.72,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3D8C1EF16C042F31FAFD",
+        "duration_hours": 0.78,
+        "title": "Aegis / Trailhead Marketplace - Renewal Confirmation"
+      },
+      {
+        "meeting_id": "01KQ45C0AD36B351A3571940",
+        "duration_hours": 0.84,
+        "title": "Aegis / Silverline Brands - Comply v2 Early Access Demo"
+      },
+      {
+        "meeting_id": "01KQAFB8DBF6E1E2FDEF0B75",
+        "duration_hours": 0.37,
+        "title": "Aegis / Maplewood Goods - SOC 2 Prep Review"
+      },
+      {
+        "meeting_id": "01KQ54917E3931712516916D",
+        "duration_hours": 0.91,
+        "title": "Aegis / Nimbus Platform - Comply v2 Preview"
+      }
+    ]
+  },
+  {
+    "topic": "hipaa compliance",
+    "meeting_count": 4,
+    "total_duration_hours": 2.11,
+    "average_duration_hours": 0.53,
+    "meetings": [
+      {
+        "meeting_id": "01KQ88B8EAEAA819C26CCBE7",
+        "duration_hours": 0.22,
+        "title": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance"
+      },
+      {
+        "meeting_id": "01KQ3BD8DEEBC7FECD107F0F",
+        "duration_hours": 0.82,
+        "title": "Aegis / Blackridge Investments - HIPAA Compliance Review"
+      },
+      {
+        "meeting_id": "01KQDD5172176D02DB51360A",
+        "duration_hours": 0.35,
+        "title": "Support Case #3286 - Vanta Health Systems API Integration Error"
+      },
+      {
+        "meeting_id": "01KQA1AFDC1306A000B0C7D9",
+        "duration_hours": 0.72,
+        "title": "Aegis / Vanta Health Systems - Backup Strategy Workshop"
+      }
+    ]
+  },
+  {
+    "topic": "roadmap planning",
+    "meeting_count": 4,
+    "total_duration_hours": 2.47,
+    "average_duration_hours": 0.62,
+    "meetings": [
+      {
+        "meeting_id": "01KQADF3D76E82BF8BA19AF2",
+        "duration_hours": 0.34,
+        "title": "All Hands - February Wrap"
+      },
+      {
+        "meeting_id": "01KQB3B16F255B65F39597D0",
+        "duration_hours": 0.53,
+        "title": "Comply v2 - Design Review"
+      },
+      {
+        "meeting_id": "01KQ7B802912366FC0A24D4F",
+        "duration_hours": 0.81,
+        "title": "All Hands - April Update"
+      },
+      {
+        "meeting_id": "01KQ31ED026F745FE2A55CCD",
+        "duration_hours": 0.79,
+        "title": "Identity Team - Q2 Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "support response time",
+    "meeting_count": 4,
+    "total_duration_hours": 1.65,
+    "average_duration_hours": 0.41,
+    "meetings": [
+      {
+        "meeting_id": "01KQ6A5CEAAFFBE3B0099E75",
+        "duration_hours": 0.35,
+        "title": "Support Case #6539 - Steelpoint Manufacturing LDAP Sync Failures"
+      },
+      {
+        "meeting_id": "01KQA7DFCE1285F52192B34B",
+        "duration_hours": 0.47,
+        "title": "Support Case #9856 - Silverline Brands Backup Window Exceeded"
+      },
+      {
+        "meeting_id": "01KQC166F678CBA584AAFF8B",
+        "duration_hours": 0.34,
+        "title": "Support Case #7615 - Crestline Wealth Group Policy Sync Delay"
+      },
+      {
+        "meeting_id": "01KQBB7C4D4789DB2F3DA9C2",
+        "duration_hours": 0.49,
+        "title": "Support Case #1750 - Vanta Health Systems SIEM Connector Issue"
+      }
+    ]
+  },
+  {
+    "topic": "workaround",
+    "meeting_count": 4,
+    "total_duration_hours": 1.1,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQ92EA85FE4C537400227D",
+        "duration_hours": 0.15,
+        "title": "Support Case #8811 - Blackridge Investments Custom Compliance Template"
+      },
+      {
+        "meeting_id": "01KQ25D8AED944B5D2A9FF60",
+        "duration_hours": 0.32,
+        "title": "Support Case #1514 - Meridian Capital Granular Restore Request"
+      },
+      {
+        "meeting_id": "01KQ38FE02AEE5AA5157F042",
+        "duration_hours": 0.23,
+        "title": "Support Case #3296 - Pinnacle Insurance Comply v2 Report Formatting Issue"
+      },
+      {
+        "meeting_id": "01KQADC32D89E2B76B698E84",
+        "duration_hours": 0.4,
+        "title": "Support Case #6635 - Nova Retail Group SSO Login Failures"
+      }
+    ]
+  },
+  {
+    "topic": "billing dispute",
+    "meeting_count": 4,
+    "total_duration_hours": 1.53,
+    "average_duration_hours": 0.38,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0C1280EDA4E70AAD7C35",
+        "duration_hours": 0.4,
+        "title": "Support Case #9279 - Summit Trust Billing Inquiry"
+      },
+      {
+        "meeting_id": "01KQ773D68723289E4A98889",
+        "duration_hours": 0.21,
+        "title": "Support Case #7572 - Brightpath Commerce Invoice Discrepancy"
+      },
+      {
+        "meeting_id": "01KQ56AA6B60801ABC01AB1C",
+        "duration_hours": 0.36,
+        "title": "Support Case #8179 - Clearwater Medical Overage Charges Dispute"
+      },
+      {
+        "meeting_id": "01KQ1DC6CA536DE1B31ED8F5",
+        "duration_hours": 0.56,
+        "title": "Aegis / Atlas Precision - Contract Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "product bug",
+    "meeting_count": 4,
+    "total_duration_hours": 1.7,
+    "average_duration_hours": 0.42,
+    "meetings": [
+      {
+        "meeting_id": "01KQ7B802912366FC0A24D4F",
+        "duration_hours": 0.81,
+        "title": "All Hands - April Update"
+      },
+      {
+        "meeting_id": "01KQ5EC1665DCFD7A6B62A59",
+        "duration_hours": 0.17,
+        "title": "Support Case #8749 - Coastal Living Co SAML Certificate Rotation Bug"
+      },
+      {
+        "meeting_id": "01KQ38FE02AEE5AA5157F042",
+        "duration_hours": 0.23,
+        "title": "Support Case #3296 - Pinnacle Insurance Comply v2 Report Formatting Issue"
+      },
+      {
+        "meeting_id": "01KQBB7C4D4789DB2F3DA9C2",
+        "duration_hours": 0.49,
+        "title": "Support Case #1750 - Vanta Health Systems SIEM Connector Issue"
+      }
+    ]
+  },
+  {
+    "topic": "audit preparation",
+    "meeting_count": 4,
+    "total_duration_hours": 1.65,
+    "average_duration_hours": 0.41,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2B4878EC7B3EE5547007",
+        "duration_hours": 0.39,
+        "title": "Aegis / Stratos Cloud - Audit Preparation"
+      },
+      {
+        "meeting_id": "01KQB95605C6F873C6036285",
+        "duration_hours": 0.41,
+        "title": "Aegis / Forge Industries - PCI DSS Compliance Review"
+      },
+      {
+        "meeting_id": "01KQ0DFE299AC7A74E8022CA",
+        "duration_hours": 0.48,
+        "title": "Aegis / Redwood Clinical - ISO 27001 Preparation"
+      },
+      {
+        "meeting_id": "01KQAFB8DBF6E1E2FDEF0B75",
+        "duration_hours": 0.37,
+        "title": "Aegis / Maplewood Goods - SOC 2 Prep Review"
+      }
+    ]
+  },
+  {
+    "topic": "product demo",
+    "meeting_count": 4,
+    "total_duration_hours": 2.55,
+    "average_duration_hours": 0.64,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2B4878EC7B3EE5547007",
+        "duration_hours": 0.39,
+        "title": "Aegis / Stratos Cloud - Audit Preparation"
+      },
+      {
+        "meeting_id": "01KQ45C0AD36B351A3571940",
+        "duration_hours": 0.84,
+        "title": "Aegis / Silverline Brands - Comply v2 Early Access Demo"
+      },
+      {
+        "meeting_id": "01KQB95605C6F873C6036285",
+        "duration_hours": 0.41,
+        "title": "Aegis / Forge Industries - PCI DSS Compliance Review"
+      },
+      {
+        "meeting_id": "01KQ54917E3931712516916D",
+        "duration_hours": 0.91,
+        "title": "Aegis / Nimbus Platform - Comply v2 Preview"
+      }
+    ]
+  },
+  {
+    "topic": "siem integration",
+    "meeting_count": 3,
+    "total_duration_hours": 1.63,
+    "average_duration_hours": 0.54,
+    "meetings": [
+      {
+        "meeting_id": "01KQ7F58A2E07B857C24624D",
+        "duration_hours": 0.34,
+        "title": "Competitive Landscape Review"
+      },
+      {
+        "meeting_id": "01KQ8D9A06510DD623EFB1A6",
+        "duration_hours": 0.8,
+        "title": "Aegis / Pinnacle Insurance - Detect Roadmap Review"
+      },
+      {
+        "meeting_id": "01KQBB7C4D4789DB2F3DA9C2",
+        "duration_hours": 0.49,
+        "title": "Support Case #1750 - Vanta Health Systems SIEM Connector Issue"
+      }
+    ]
+  },
+  {
+    "topic": "customer retention",
+    "meeting_count": 3,
+    "total_duration_hours": 1.46,
+    "average_duration_hours": 0.49,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1A6B7E81B06F4A13B60D",
+        "duration_hours": 0.26,
+        "title": "Support Case #6977 - Brightpath Commerce Slow Backup Performance"
+      },
+      {
+        "meeting_id": "01KQ298F2846EFE59B0D70E2",
+        "duration_hours": 0.44,
+        "title": "Competitive Threat Assessment - Post Outage"
+      },
+      {
+        "meeting_id": "01KQ764171AC27A3A94DC695",
+        "duration_hours": 0.76,
+        "title": "Detect Reliability - 30-Day Review"
+      }
+    ]
+  },
+  {
+    "topic": "alert fatigue",
+    "meeting_count": 3,
+    "total_duration_hours": 1.91,
+    "average_duration_hours": 0.64,
+    "meetings": [
+      {
+        "meeting_id": "01KQ77F2867FC54E13A8C495",
+        "duration_hours": 0.76,
+        "title": "Aegis / Brightpath Commerce - Detect Module Deployment"
+      },
+      {
+        "meeting_id": "01KQ8D9A06510DD623EFB1A6",
+        "duration_hours": 0.8,
+        "title": "Aegis / Pinnacle Insurance - Detect Roadmap Review"
+      },
+      {
+        "meeting_id": "01KQ45F6F7349D0A620571F1",
+        "duration_hours": 0.35,
+        "title": "Aegis / Brightpath Commerce - Competitive Evaluation"
+      }
+    ]
+  },
+  {
+    "topic": "customer communication",
+    "meeting_count": 3,
+    "total_duration_hours": 1.23,
+    "average_duration_hours": 0.41,
+    "meetings": [
+      {
+        "meeting_id": "01KQ46A9DE0AECB006D897A0",
+        "duration_hours": 0.28,
+        "title": "Detect Outage - Escalation Bridge"
+      },
+      {
+        "meeting_id": "01KQ3CE40428CCC5FF433FFC",
+        "duration_hours": 0.36,
+        "title": "Detect Outage - Post-Incident Review"
+      },
+      {
+        "meeting_id": "01KQ03B0303900521BB089CA",
+        "duration_hours": 0.59,
+        "title": "Detect Outage - Remediation Plan Review"
+      }
+    ]
+  },
+  {
+    "topic": "competitive threat",
+    "meeting_count": 3,
+    "total_duration_hours": 1.83,
+    "average_duration_hours": 0.61,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0F8AFF3DA34FD4580008",
+        "duration_hours": 0.69,
+        "title": "Aegis / Cobalt Software - Q2 Planning"
+      },
+      {
+        "meeting_id": "01KQ6CAA850EAFDC48B52846",
+        "duration_hours": 0.56,
+        "title": "Aegis / Ironworks Corp - Vendor Comparison Discussion"
+      },
+      {
+        "meeting_id": "01KQ45C76AF3AEA6B3EA6697",
+        "duration_hours": 0.58,
+        "title": "Aegis / Steelpoint Manufacturing - Contract Review"
+      }
+    ]
+  },
+  {
+    "topic": "healthcare",
+    "meeting_count": 3,
+    "total_duration_hours": 1.51,
+    "average_duration_hours": 0.5,
+    "meetings": [
+      {
+        "meeting_id": "01KQ85D10E82A26A8F754FB8",
+        "duration_hours": 0.56,
+        "title": "Aegis / Bridgeport Health - Compliance Review"
+      },
+      {
+        "meeting_id": "01KQD4D9DEBA2D55AC2AA9F5",
+        "duration_hours": 0.47,
+        "title": "Aegis / Keystone Health - Renewal Planning"
+      },
+      {
+        "meeting_id": "01KQ0DFE299AC7A74E8022CA",
+        "duration_hours": 0.48,
+        "title": "Aegis / Redwood Clinical - ISO 27001 Preparation"
+      }
+    ]
+  },
+  {
+    "topic": "product feedback",
+    "meeting_count": 3,
+    "total_duration_hours": 1.58,
+    "average_duration_hours": 0.53,
+    "meetings": [
+      {
+        "meeting_id": "01KQ6A5CEAAFFBE3B0099E75",
+        "duration_hours": 0.35,
+        "title": "Support Case #6539 - Steelpoint Manufacturing LDAP Sync Failures"
+      },
+      {
+        "meeting_id": "01KQ7FA71CF70FAFEE4B6251",
+        "duration_hours": 0.56,
+        "title": "Aegis / Nova Retail Group - Renewal Discussion"
+      },
+      {
+        "meeting_id": "01KQ51DC4345D9DAE005678C",
+        "duration_hours": 0.67,
+        "title": "Aegis / Redwood Clinical - Product Feedback Session"
+      }
+    ]
+  },
+  {
+    "topic": "sprint retrospective",
+    "meeting_count": 3,
+    "total_duration_hours": 1.17,
+    "average_duration_hours": 0.39,
+    "meetings": [
+      {
+        "meeting_id": "01KQF9600A904ADE8605B3F0",
+        "duration_hours": 0.31,
+        "title": "Detect Team - Reliability Sprint Retro"
+      },
+      {
+        "meeting_id": "01KQ4EE836687F95080D92AB",
+        "duration_hours": 0.43,
+        "title": "Detect Team - Sprint Planning"
+      },
+      {
+        "meeting_id": "01KQ3F90FF9EBC3DB3632514",
+        "duration_hours": 0.43,
+        "title": "Identity Team - Sprint Retro"
+      }
+    ]
+  },
+  {
+    "topic": "false positives",
+    "meeting_count": 3,
+    "total_duration_hours": 1.43,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQ8C5A044F54EE1774D53C",
+        "duration_hours": 0.6,
+        "title": "Aegis / Helix Data - Post-Incident Review"
+      },
+      {
+        "meeting_id": "01KQEDE682B4A8D67C657CF1",
+        "duration_hours": 0.23,
+        "title": "Support Case #3103 - Silverline Brands Detect False Positives After Patch"
+      },
+      {
+        "meeting_id": "01KQ41FB5CCFD9EA583FB020",
+        "duration_hours": 0.6,
+        "title": "Aegis / Harborview Banking - Threat Detection Tuning"
+      }
+    ]
+  },
+  {
+    "topic": "backup and recovery",
+    "meeting_count": 3,
+    "total_duration_hours": 1.59,
+    "average_duration_hours": 0.53,
+    "meetings": [
+      {
+        "meeting_id": "01KQ25D8AED944B5D2A9FF60",
+        "duration_hours": 0.32,
+        "title": "Support Case #1514 - Meridian Capital Granular Restore Request"
+      },
+      {
+        "meeting_id": "01KQ560FF1570C5E7F71D752",
+        "duration_hours": 0.76,
+        "title": "Aegis / Coastal Living Co - Protect Module Expansion"
+      },
+      {
+        "meeting_id": "01KQ9BB82FD97C9607D57E90",
+        "duration_hours": 0.51,
+        "title": "Aegis / Coastal Living Co - Onboarding Kickoff"
+      }
+    ]
+  },
+  {
+    "topic": "platform reliability",
+    "meeting_count": 3,
+    "total_duration_hours": 1.38,
+    "average_duration_hours": 0.46,
+    "meetings": [
+      {
+        "meeting_id": "01KQEDB92E33CF9945A7F71B",
+        "duration_hours": 0.22,
+        "title": "URGENT: Cobalt Software - Aegis Detect Dashboard Down"
+      },
+      {
+        "meeting_id": "01KQC1267BEB344076DD7656",
+        "duration_hours": 0.59,
+        "title": "Aegis / Ironclad Financial - Account Recovery Check-in"
+      },
+      {
+        "meeting_id": "01KQA0F0BE68E74D66EB4171",
+        "duration_hours": 0.57,
+        "title": "Competitive Response Strategy"
+      }
+    ]
+  },
+  {
+    "topic": "competitive evaluation",
+    "meeting_count": 3,
+    "total_duration_hours": 1.9,
+    "average_duration_hours": 0.63,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1DCC80852AE384C898C9",
+        "duration_hours": 0.75,
+        "title": "Aegis / Quantum Edge - Renewal Concerns"
+      },
+      {
+        "meeting_id": "01KQC1267BEB344076DD7656",
+        "duration_hours": 0.59,
+        "title": "Aegis / Ironclad Financial - Account Recovery Check-in"
+      },
+      {
+        "meeting_id": "01KQ7FA71CF70FAFEE4B6251",
+        "duration_hours": 0.56,
+        "title": "Aegis / Nova Retail Group - Renewal Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "sla breach",
+    "meeting_count": 3,
+    "total_duration_hours": 1.29,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1DCC80852AE384C898C9",
+        "duration_hours": 0.75,
+        "title": "Aegis / Quantum Edge - Renewal Concerns"
+      },
+      {
+        "meeting_id": "01KQ325BDEDEE927D2970775",
+        "duration_hours": 0.19,
+        "title": "Support Case #5889 - Ridgeline Logistics Detect Latency Issues"
+      },
+      {
+        "meeting_id": "01KQ2D93184912F0147315E7",
+        "duration_hours": 0.35,
+        "title": "URGENT: Blackridge Investments - Complete Loss of Threat Visibility"
+      }
+    ]
+  },
+  {
+    "topic": "data retention",
+    "meeting_count": 3,
+    "total_duration_hours": 1.32,
+    "average_duration_hours": 0.44,
+    "meetings": [
+      {
+        "meeting_id": "01KQ773D68723289E4A98889",
+        "duration_hours": 0.21,
+        "title": "Support Case #7572 - Brightpath Commerce Invoice Discrepancy"
+      },
+      {
+        "meeting_id": "01KQ41FB5CCFD9EA583FB020",
+        "duration_hours": 0.6,
+        "title": "Aegis / Harborview Banking - Threat Detection Tuning"
+      },
+      {
+        "meeting_id": "01KQ9BB82FD97C9607D57E90",
+        "duration_hours": 0.51,
+        "title": "Aegis / Coastal Living Co - Onboarding Kickoff"
+      }
+    ]
+  },
+  {
+    "topic": "ot security",
+    "meeting_count": 3,
+    "total_duration_hours": 1.24,
+    "average_duration_hours": 0.41,
+    "meetings": [
+      {
+        "meeting_id": "01KQ325BDEDEE927D2970775",
+        "duration_hours": 0.19,
+        "title": "Support Case #5889 - Ridgeline Logistics Detect Latency Issues"
+      },
+      {
+        "meeting_id": "01KQ6CAA850EAFDC48B52846",
+        "duration_hours": 0.56,
+        "title": "Aegis / Ironworks Corp - Vendor Comparison Discussion"
+      },
+      {
+        "meeting_id": "01KQD199788883B6F18C81E8",
+        "duration_hours": 0.49,
+        "title": "Aegis / Atlas Precision - Annual Review & Renewal"
+      }
+    ]
+  },
+  {
+    "topic": "hipaa",
+    "meeting_count": 3,
+    "total_duration_hours": 1.8,
+    "average_duration_hours": 0.6,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56786DD1E8A1BF174FDD",
+        "duration_hours": 0.43,
+        "title": "Support Case #1993 - Forge Industries Comply v2 Early Access Question"
+      },
+      {
+        "meeting_id": "01KQ1DE954A807A5D2653175",
+        "duration_hours": 0.66,
+        "title": "Comply v2 - Launch Readiness Review"
+      },
+      {
+        "meeting_id": "01KQ4D01DCB15C69672AB5AF",
+        "duration_hours": 0.71,
+        "title": "Aegis / Clearwater Medical - Comply v2 Deployment Kickoff"
+      }
+    ]
+  },
+  {
+    "topic": "soc 2",
+    "meeting_count": 3,
+    "total_duration_hours": 1.51,
+    "average_duration_hours": 0.5,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4D01DCB15C69672AB5AF",
+        "duration_hours": 0.71,
+        "title": "Aegis / Clearwater Medical - Comply v2 Deployment Kickoff"
+      },
+      {
+        "meeting_id": "01KQ2B4878EC7B3EE5547007",
+        "duration_hours": 0.39,
+        "title": "Aegis / Stratos Cloud - Audit Preparation"
+      },
+      {
+        "meeting_id": "01KQB95605C6F873C6036285",
+        "duration_hours": 0.41,
+        "title": "Aegis / Forge Industries - PCI DSS Compliance Review"
+      }
+    ]
+  },
+  {
+    "topic": "roadmap prioritization",
+    "meeting_count": 2,
+    "total_duration_hours": 0.7,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ7F58A2E07B857C24624D",
+        "duration_hours": 0.34,
+        "title": "Competitive Landscape Review"
+      },
+      {
+        "meeting_id": "01KQ3CE40428CCC5FF433FFC",
+        "duration_hours": 0.36,
+        "title": "Detect Outage - Post-Incident Review"
+      }
+    ]
+  },
+  {
+    "topic": "pipeline failure",
+    "meeting_count": 2,
+    "total_duration_hours": 0.77,
+    "average_duration_hours": 0.39,
+    "meetings": [
+      {
+        "meeting_id": "01KQE110900B8A65D80AE694",
+        "duration_hours": 0.27,
+        "title": "Detect Outage - Root Cause Analysis"
+      },
+      {
+        "meeting_id": "01KQ38C4101D6774F2F02331",
+        "duration_hours": 0.5,
+        "title": "INCIDENT: Detect Pipeline Failure - War Room"
+      }
+    ]
+  },
+  {
+    "topic": "post-mortem",
+    "meeting_count": 2,
+    "total_duration_hours": 0.71,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQE110900B8A65D80AE694",
+        "duration_hours": 0.27,
+        "title": "Detect Outage - Root Cause Analysis"
+      },
+      {
+        "meeting_id": "01KQ298F2846EFE59B0D70E2",
+        "duration_hours": 0.44,
+        "title": "Competitive Threat Assessment - Post Outage"
+      }
+    ]
+  },
+  {
+    "topic": "identity & access management",
+    "meeting_count": 2,
+    "total_duration_hours": 1.67,
+    "average_duration_hours": 0.83,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5A966832A146DA4B7D41",
+        "duration_hours": 0.88,
+        "title": "Aegis / Summit Trust - Platform Concerns Discussion"
+      },
+      {
+        "meeting_id": "01KQ31ED026F745FE2A55CCD",
+        "duration_hours": 0.79,
+        "title": "Identity Team - Q2 Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "outage follow-up",
+    "meeting_count": 2,
+    "total_duration_hours": 1.66,
+    "average_duration_hours": 0.83,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5A966832A146DA4B7D41",
+        "duration_hours": 0.88,
+        "title": "Aegis / Summit Trust - Platform Concerns Discussion"
+      },
+      {
+        "meeting_id": "01KQ3D8C1EF16C042F31FAFD",
+        "duration_hours": 0.78,
+        "title": "Aegis / Trailhead Marketplace - Renewal Confirmation"
+      }
+    ]
+  },
+  {
+    "topic": "backup performance",
+    "meeting_count": 2,
+    "total_duration_hours": 0.73,
+    "average_duration_hours": 0.36,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1A6B7E81B06F4A13B60D",
+        "duration_hours": 0.26,
+        "title": "Support Case #6977 - Brightpath Commerce Slow Backup Performance"
+      },
+      {
+        "meeting_id": "01KQA7DFCE1285F52192B34B",
+        "duration_hours": 0.47,
+        "title": "Support Case #9856 - Silverline Brands Backup Window Exceeded"
+      }
+    ]
+  },
+  {
+    "topic": "escalation",
+    "meeting_count": 2,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.3,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1A6B7E81B06F4A13B60D",
+        "duration_hours": 0.26,
+        "title": "Support Case #6977 - Brightpath Commerce Slow Backup Performance"
+      },
+      {
+        "meeting_id": "01KQDD5172176D02DB51360A",
+        "duration_hours": 0.35,
+        "title": "Support Case #3286 - Vanta Health Systems API Integration Error"
+      }
+    ]
+  },
+  {
+    "topic": "sla compliance",
+    "meeting_count": 2,
+    "total_duration_hours": 1.08,
+    "average_duration_hours": 0.54,
+    "meetings": [
+      {
+        "meeting_id": "01KQ46A9DE0AECB006D897A0",
+        "duration_hours": 0.28,
+        "title": "Detect Outage - Escalation Bridge"
+      },
+      {
+        "meeting_id": "01KQ2331EFD78BF3B1CAB747",
+        "duration_hours": 0.8,
+        "title": "Detect Outage - Customer Impact Assessment"
+      }
+    ]
+  },
+  {
+    "topic": "soc 2 audit",
+    "meeting_count": 2,
+    "total_duration_hours": 0.83,
+    "average_duration_hours": 0.41,
+    "meetings": [
+      {
+        "meeting_id": "01KQ88B8EAEAA819C26CCBE7",
+        "duration_hours": 0.22,
+        "title": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance"
+      },
+      {
+        "meeting_id": "01KQ1267C6AA7D9B3125FEC8",
+        "duration_hours": 0.61,
+        "title": "SOC 2 Audit Preparation - Internal"
+      }
+    ]
+  },
+  {
+    "topic": "incident communication failure",
+    "meeting_count": 2,
+    "total_duration_hours": 0.5,
+    "average_duration_hours": 0.25,
+    "meetings": [
+      {
+        "meeting_id": "01KQ88B8EAEAA819C26CCBE7",
+        "duration_hours": 0.22,
+        "title": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance"
+      },
+      {
+        "meeting_id": "01KQBBF753B44DE677670E6D",
+        "duration_hours": 0.28,
+        "title": "Support Case #6147 - Summit Trust Detect Alert Delays"
+      }
+    ]
+  },
+  {
+    "topic": "logvault integration",
+    "meeting_count": 2,
+    "total_duration_hours": 1.03,
+    "average_duration_hours": 0.52,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56D878454E5783DC6D94",
+        "duration_hours": 0.21,
+        "title": "Support Case #3536 - Stratos Cloud LogVault Integration Timeout"
+      },
+      {
+        "meeting_id": "01KQ3BD8DEEBC7FECD107F0F",
+        "duration_hours": 0.82,
+        "title": "Aegis / Blackridge Investments - HIPAA Compliance Review"
+      }
+    ]
+  },
+  {
+    "topic": "data backfill",
+    "meeting_count": 2,
+    "total_duration_hours": 0.5,
+    "average_duration_hours": 0.25,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56D878454E5783DC6D94",
+        "duration_hours": 0.21,
+        "title": "Support Case #3536 - Stratos Cloud LogVault Integration Timeout"
+      },
+      {
+        "meeting_id": "01KQ94C2B8B9B4668F3D3491",
+        "duration_hours": 0.29,
+        "title": "Support Case #6573 - Ridgeline Logistics Detect Data Gaps"
+      }
+    ]
+  },
+  {
+    "topic": "circuit breaker",
+    "meeting_count": 2,
+    "total_duration_hours": 0.96,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56D878454E5783DC6D94",
+        "duration_hours": 0.21,
+        "title": "Support Case #3536 - Stratos Cloud LogVault Integration Timeout"
+      },
+      {
+        "meeting_id": "01KQ445B1B5B890316C9E300",
+        "duration_hours": 0.75,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "product outage",
+    "meeting_count": 2,
+    "total_duration_hours": 0.99,
+    "average_duration_hours": 0.49,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2331EFD78BF3B1CAB747",
+        "duration_hours": 0.8,
+        "title": "Detect Outage - Customer Impact Assessment"
+      },
+      {
+        "meeting_id": "01KQ325BDEDEE927D2970775",
+        "duration_hours": 0.19,
+        "title": "Support Case #5889 - Ridgeline Logistics Detect Latency Issues"
+      }
+    ]
+  },
+  {
+    "topic": "customer escalation",
+    "meeting_count": 2,
+    "total_duration_hours": 1.3,
+    "average_duration_hours": 0.65,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2331EFD78BF3B1CAB747",
+        "duration_hours": 0.8,
+        "title": "Detect Outage - Customer Impact Assessment"
+      },
+      {
+        "meeting_id": "01KQ38C4101D6774F2F02331",
+        "duration_hours": 0.5,
+        "title": "INCIDENT: Detect Pipeline Failure - War Room"
+      }
+    ]
+  },
+  {
+    "topic": "multi-framework compliance",
+    "meeting_count": 2,
+    "total_duration_hours": 0.93,
+    "average_duration_hours": 0.47,
+    "meetings": [
+      {
+        "meeting_id": "01KQ85D10E82A26A8F754FB8",
+        "duration_hours": 0.56,
+        "title": "Aegis / Bridgeport Health - Compliance Review"
+      },
+      {
+        "meeting_id": "01KQAFB8DBF6E1E2FDEF0B75",
+        "duration_hours": 0.37,
+        "title": "Aegis / Maplewood Goods - SOC 2 Prep Review"
+      }
+    ]
+  },
+  {
+    "topic": "feature gap",
+    "meeting_count": 2,
+    "total_duration_hours": 0.89,
+    "average_duration_hours": 0.45,
+    "meetings": [
+      {
+        "meeting_id": "01KQ65D43540846FA994B6C4",
+        "duration_hours": 0.66,
+        "title": "Aegis / Frostbyte AI - Product Feedback"
+      },
+      {
+        "meeting_id": "01KQ9A6BE09D73A9BB5798C7",
+        "duration_hours": 0.23,
+        "title": "Support Case #3615 - Nimbus Platform Custom Report Request"
+      }
+    ]
+  },
+  {
+    "topic": "soc 2 compliance",
+    "meeting_count": 2,
+    "total_duration_hours": 1.03,
+    "average_duration_hours": 0.52,
+    "meetings": [
+      {
+        "meeting_id": "01KQ65D43540846FA994B6C4",
+        "duration_hours": 0.66,
+        "title": "Aegis / Frostbyte AI - Product Feedback"
+      },
+      {
+        "meeting_id": "01KQAFB8DBF6E1E2FDEF0B75",
+        "duration_hours": 0.37,
+        "title": "Aegis / Maplewood Goods - SOC 2 Prep Review"
+      }
+    ]
+  },
+  {
+    "topic": "identity access management",
+    "meeting_count": 2,
+    "total_duration_hours": 1.2,
+    "average_duration_hours": 0.6,
+    "meetings": [
+      {
+        "meeting_id": "01KQ65D43540846FA994B6C4",
+        "duration_hours": 0.66,
+        "title": "Aegis / Frostbyte AI - Product Feedback"
+      },
+      {
+        "meeting_id": "01KQC3A2EBC501837E973B16",
+        "duration_hours": 0.54,
+        "title": "Aegis / Frostbyte AI - Identity Module Setup"
+      }
+    ]
+  },
+  {
+    "topic": "competitive displacement",
+    "meeting_count": 2,
+    "total_duration_hours": 1.25,
+    "average_duration_hours": 0.62,
+    "meetings": [
+      {
+        "meeting_id": "01KQ298F2846EFE59B0D70E2",
+        "duration_hours": 0.44,
+        "title": "Competitive Threat Assessment - Post Outage"
+      },
+      {
+        "meeting_id": "01KQ410FB7E434BA3F99EE7D",
+        "duration_hours": 0.81,
+        "title": "Aegis / Axiom Labs - Multi-Year Renewal"
+      }
+    ]
+  },
+  {
+    "topic": "audit workflow",
+    "meeting_count": 2,
+    "total_duration_hours": 0.9,
+    "average_duration_hours": 0.45,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9A6BE09D73A9BB5798C7",
+        "duration_hours": 0.23,
+        "title": "Support Case #3615 - Nimbus Platform Custom Report Request"
+      },
+      {
+        "meeting_id": "01KQ51DC4345D9DAE005678C",
+        "duration_hours": 0.67,
+        "title": "Aegis / Redwood Clinical - Product Feedback Session"
+      }
+    ]
+  },
+  {
+    "topic": "early access program",
+    "meeting_count": 2,
+    "total_duration_hours": 0.38,
+    "average_duration_hours": 0.19,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9A6BE09D73A9BB5798C7",
+        "duration_hours": 0.23,
+        "title": "Support Case #3615 - Nimbus Platform Custom Report Request"
+      },
+      {
+        "meeting_id": "01KQ92EA85FE4C537400227D",
+        "duration_hours": 0.15,
+        "title": "Support Case #8811 - Blackridge Investments Custom Compliance Template"
+      }
+    ]
+  },
+  {
+    "topic": "renewal risk",
+    "meeting_count": 2,
+    "total_duration_hours": 0.7,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3CE40428CCC5FF433FFC",
+        "duration_hours": 0.36,
+        "title": "Detect Outage - Post-Incident Review"
+      },
+      {
+        "meeting_id": "01KQC166F678CBA584AAFF8B",
+        "duration_hours": 0.34,
+        "title": "Support Case #7615 - Crestline Wealth Group Policy Sync Delay"
+      }
+    ]
+  },
+  {
+    "topic": "reliability engineering",
+    "meeting_count": 2,
+    "total_duration_hours": 1.12,
+    "average_duration_hours": 0.56,
+    "meetings": [
+      {
+        "meeting_id": "01KQF9600A904ADE8605B3F0",
+        "duration_hours": 0.31,
+        "title": "Detect Team - Reliability Sprint Retro"
+      },
+      {
+        "meeting_id": "01KQ7B802912366FC0A24D4F",
+        "duration_hours": 0.81,
+        "title": "All Hands - April Update"
+      }
+    ]
+  },
+  {
+    "topic": "financial services",
+    "meeting_count": 2,
+    "total_duration_hours": 0.75,
+    "average_duration_hours": 0.38,
+    "meetings": [
+      {
+        "meeting_id": "01KQ92EA85FE4C537400227D",
+        "duration_hours": 0.15,
+        "title": "Support Case #8811 - Blackridge Investments Custom Compliance Template"
+      },
+      {
+        "meeting_id": "01KQ41FB5CCFD9EA583FB020",
+        "duration_hours": 0.6,
+        "title": "Aegis / Harborview Banking - Threat Detection Tuning"
+      }
+    ]
+  },
+  {
+    "topic": "product update",
+    "meeting_count": 2,
+    "total_duration_hours": 1.35,
+    "average_duration_hours": 0.68,
+    "meetings": [
+      {
+        "meeting_id": "01KQA502E222E2A60330237B",
+        "duration_hours": 0.69,
+        "title": "Aegis / Pineridge Systems - Q1 Business Review"
+      },
+      {
+        "meeting_id": "01KQ4D71CDFB1045A2458216",
+        "duration_hours": 0.66,
+        "title": "Aegis / Bridgeport Health - Renewal Finalization"
+      }
+    ]
+  },
+  {
+    "topic": "pipeline reliability",
+    "meeting_count": 2,
+    "total_duration_hours": 1.08,
+    "average_duration_hours": 0.54,
+    "meetings": [
+      {
+        "meeting_id": "01KQ8C5A044F54EE1774D53C",
+        "duration_hours": 0.6,
+        "title": "Aegis / Helix Data - Post-Incident Review"
+      },
+      {
+        "meeting_id": "01KQ0CAE7F064EC93F0540CA",
+        "duration_hours": 0.48,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "competitor evaluation",
+    "meeting_count": 2,
+    "total_duration_hours": 0.95,
+    "average_duration_hours": 0.47,
+    "meetings": [
+      {
+        "meeting_id": "01KQ8C5A044F54EE1774D53C",
+        "duration_hours": 0.6,
+        "title": "Aegis / Helix Data - Post-Incident Review"
+      },
+      {
+        "meeting_id": "01KQ45F6F7349D0A620571F1",
+        "duration_hours": 0.35,
+        "title": "Aegis / Brightpath Commerce - Competitive Evaluation"
+      }
+    ]
+  },
+  {
+    "topic": "contract negotiation",
+    "meeting_count": 2,
+    "total_duration_hours": 1.37,
+    "average_duration_hours": 0.69,
+    "meetings": [
+      {
+        "meeting_id": "01KQ410FB7E434BA3F99EE7D",
+        "duration_hours": 0.81,
+        "title": "Aegis / Axiom Labs - Multi-Year Renewal"
+      },
+      {
+        "meeting_id": "01KQ1DC6CA536DE1B31ED8F5",
+        "duration_hours": 0.56,
+        "title": "Aegis / Atlas Precision - Contract Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "threat monitoring",
+    "meeting_count": 2,
+    "total_duration_hours": 0.68,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQEDB92E33CF9945A7F71B",
+        "duration_hours": 0.22,
+        "title": "URGENT: Cobalt Software - Aegis Detect Dashboard Down"
+      },
+      {
+        "meeting_id": "01KQ5D47170D4828E89EDE37",
+        "duration_hours": 0.46,
+        "title": "Support Case #7537 - Forge Industries Detect Recovery Confirmation"
+      }
+    ]
+  },
+  {
+    "topic": "alert latency",
+    "meeting_count": 2,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQBBF753B44DE677670E6D",
+        "duration_hours": 0.28,
+        "title": "Support Case #6147 - Summit Trust Detect Alert Delays"
+      },
+      {
+        "meeting_id": "01KQ325BDEDEE927D2970775",
+        "duration_hours": 0.19,
+        "title": "Support Case #5889 - Ridgeline Logistics Detect Latency Issues"
+      }
+    ]
+  },
+  {
+    "topic": "backup failure",
+    "meeting_count": 2,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQDD5172176D02DB51360A",
+        "duration_hours": 0.35,
+        "title": "Support Case #3286 - Vanta Health Systems API Integration Error"
+      },
+      {
+        "meeting_id": "01KQ3C837D7EF689408DCF95",
+        "duration_hours": 0.32,
+        "title": "Support Case #2638 - Pineridge Systems CloudPrime S3 Backup Connector"
+      }
+    ]
+  },
+  {
+    "topic": "launch readiness",
+    "meeting_count": 2,
+    "total_duration_hours": 1.35,
+    "average_duration_hours": 0.68,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1DE954A807A5D2653175",
+        "duration_hours": 0.66,
+        "title": "Comply v2 - Launch Readiness Review"
+      },
+      {
+        "meeting_id": "01KQCF9872BF130D33B1B5EC",
+        "duration_hours": 0.69,
+        "title": "Comply v2 - Launch Day Checklist"
+      }
+    ]
+  },
+  {
+    "topic": "iso 27001",
+    "meeting_count": 2,
+    "total_duration_hours": 0.87,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2B4878EC7B3EE5547007",
+        "duration_hours": 0.39,
+        "title": "Aegis / Stratos Cloud - Audit Preparation"
+      },
+      {
+        "meeting_id": "01KQ0DFE299AC7A74E8022CA",
+        "duration_hours": 0.48,
+        "title": "Aegis / Redwood Clinical - ISO 27001 Preparation"
+      }
+    ]
+  },
+  {
+    "topic": "technical debt",
+    "meeting_count": 2,
+    "total_duration_hours": 0.89,
+    "average_duration_hours": 0.45,
+    "meetings": [
+      {
+        "meeting_id": "01KQ38C4101D6774F2F02331",
+        "duration_hours": 0.5,
+        "title": "INCIDENT: Detect Pipeline Failure - War Room"
+      },
+      {
+        "meeting_id": "01KQD1270E98A7DFC55ADCF8",
+        "duration_hours": 0.39,
+        "title": "Protect Performance - Scalability Concerns"
+      }
+    ]
+  },
+  {
+    "topic": "scim provisioning",
+    "meeting_count": 2,
+    "total_duration_hours": 0.78,
+    "average_duration_hours": 0.39,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5F364545B542671FF9CE",
+        "duration_hours": 0.35,
+        "title": "Support Case #3546 - Meridian Capital SCIM Provisioning Request"
+      },
+      {
+        "meeting_id": "01KQ3F90FF9EBC3DB3632514",
+        "duration_hours": 0.43,
+        "title": "Identity Team - Sprint Retro"
+      }
+    ]
+  },
+  {
+    "topic": "overage charges",
+    "meeting_count": 2,
+    "total_duration_hours": 0.92,
+    "average_duration_hours": 0.46,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56AA6B60801ABC01AB1C",
+        "duration_hours": 0.36,
+        "title": "Support Case #8179 - Clearwater Medical Overage Charges Dispute"
+      },
+      {
+        "meeting_id": "01KQ1DC6CA536DE1B31ED8F5",
+        "duration_hours": 0.56,
+        "title": "Aegis / Atlas Precision - Contract Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "pci dss compliance",
+    "meeting_count": 2,
+    "total_duration_hours": 0.92,
+    "average_duration_hours": 0.46,
+    "meetings": [
+      {
+        "meeting_id": "01KQB95605C6F873C6036285",
+        "duration_hours": 0.41,
+        "title": "Aegis / Forge Industries - PCI DSS Compliance Review"
+      },
+      {
+        "meeting_id": "01KQ9BB82FD97C9607D57E90",
+        "duration_hours": 0.51,
+        "title": "Aegis / Coastal Living Co - Onboarding Kickoff"
+      }
+    ]
+  },
+  {
+    "topic": "competitive analysis",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQ7F58A2E07B857C24624D",
+        "duration_hours": 0.34,
+        "title": "Competitive Landscape Review"
+      }
+    ]
+  },
+  {
+    "topic": "product gaps",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQ7F58A2E07B857C24624D",
+        "duration_hours": 0.34,
+        "title": "Competitive Landscape Review"
+      }
+    ]
+  },
+  {
+    "topic": "compliance features",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQ7F58A2E07B857C24624D",
+        "duration_hours": 0.34,
+        "title": "Competitive Landscape Review"
+      }
+    ]
+  },
+  {
+    "topic": "pricing pressure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQ7F58A2E07B857C24624D",
+        "duration_hours": 0.34,
+        "title": "Competitive Landscape Review"
+      }
+    ]
+  },
+  {
+    "topic": "health checks",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "meetings": [
+      {
+        "meeting_id": "01KQE110900B8A65D80AE694",
+        "duration_hours": 0.27,
+        "title": "Detect Outage - Root Cause Analysis"
+      }
+    ]
+  },
+  {
+    "topic": "chaos engineering",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "meetings": [
+      {
+        "meeting_id": "01KQE110900B8A65D80AE694",
+        "duration_hours": 0.27,
+        "title": "Detect Outage - Root Cause Analysis"
+      }
+    ]
+  },
+  {
+    "topic": "mfa enforcement",
+    "meeting_count": 1,
+    "total_duration_hours": 0.88,
+    "average_duration_hours": 0.88,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5A966832A146DA4B7D41",
+        "duration_hours": 0.88,
+        "title": "Aegis / Summit Trust - Platform Concerns Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "support escalation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.88,
+    "average_duration_hours": 0.88,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5A966832A146DA4B7D41",
+        "duration_hours": 0.88,
+        "title": "Aegis / Summit Trust - Platform Concerns Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "agent version update",
+    "meeting_count": 1,
+    "total_duration_hours": 0.26,
+    "average_duration_hours": 0.26,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1A6B7E81B06F4A13B60D",
+        "duration_hours": 0.26,
+        "title": "Support Case #6977 - Brightpath Commerce Slow Backup Performance"
+      }
+    ]
+  },
+  {
+    "topic": "notification gap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.26,
+    "average_duration_hours": 0.26,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1A6B7E81B06F4A13B60D",
+        "duration_hours": 0.26,
+        "title": "Support Case #6977 - Brightpath Commerce Slow Backup Performance"
+      }
+    ]
+  },
+  {
+    "topic": "deployment planning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ77F2867FC54E13A8C495",
+        "duration_hours": 0.76,
+        "title": "Aegis / Brightpath Commerce - Detect Module Deployment"
+      }
+    ]
+  },
+  {
+    "topic": "reliability incident",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ77F2867FC54E13A8C495",
+        "duration_hours": 0.76,
+        "title": "Aegis / Brightpath Commerce - Detect Module Deployment"
+      }
+    ]
+  },
+  {
+    "topic": "cloud infrastructure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ77F2867FC54E13A8C495",
+        "duration_hours": 0.76,
+        "title": "Aegis / Brightpath Commerce - Detect Module Deployment"
+      }
+    ]
+  },
+  {
+    "topic": "integrations",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ77F2867FC54E13A8C495",
+        "duration_hours": 0.76,
+        "title": "Aegis / Brightpath Commerce - Detect Module Deployment"
+      }
+    ]
+  },
+  {
+    "topic": "architecture gap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQ46A9DE0AECB006D897A0",
+        "duration_hours": 0.28,
+        "title": "Detect Outage - Escalation Bridge"
+      }
+    ]
+  },
+  {
+    "topic": "product upsell",
+    "meeting_count": 1,
+    "total_duration_hours": 0.78,
+    "average_duration_hours": 0.78,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3D8C1EF16C042F31FAFD",
+        "duration_hours": 0.78,
+        "title": "Aegis / Trailhead Marketplace - Renewal Confirmation"
+      }
+    ]
+  },
+  {
+    "topic": "infrastructure architecture",
+    "meeting_count": 1,
+    "total_duration_hours": 0.22,
+    "average_duration_hours": 0.22,
+    "meetings": [
+      {
+        "meeting_id": "01KQ88B8EAEAA819C26CCBE7",
+        "duration_hours": 0.22,
+        "title": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance"
+      }
+    ]
+  },
+  {
+    "topic": "incident follow-up",
+    "meeting_count": 1,
+    "total_duration_hours": 0.21,
+    "average_duration_hours": 0.21,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56D878454E5783DC6D94",
+        "duration_hours": 0.21,
+        "title": "Support Case #3536 - Stratos Cloud LogVault Integration Timeout"
+      }
+    ]
+  },
+  {
+    "topic": "cloud expansion",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0F8AFF3DA34FD4580008",
+        "duration_hours": 0.69,
+        "title": "Aegis / Cobalt Software - Q2 Planning"
+      }
+    ]
+  },
+  {
+    "topic": "qa coverage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQADF3D76E82BF8BA19AF2",
+        "duration_hours": 0.34,
+        "title": "All Hands - February Wrap"
+      }
+    ]
+  },
+  {
+    "topic": "customer churn",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQADF3D76E82BF8BA19AF2",
+        "duration_hours": 0.34,
+        "title": "All Hands - February Wrap"
+      }
+    ]
+  },
+  {
+    "topic": "upsell opportunity",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQADF3D76E82BF8BA19AF2",
+        "duration_hours": 0.34,
+        "title": "All Hands - February Wrap"
+      }
+    ]
+  },
+  {
+    "topic": "feature requests",
+    "meeting_count": 1,
+    "total_duration_hours": 0.8,
+    "average_duration_hours": 0.8,
+    "meetings": [
+      {
+        "meeting_id": "01KQ8D9A06510DD623EFB1A6",
+        "duration_hours": 0.8,
+        "title": "Aegis / Pinnacle Insurance - Detect Roadmap Review"
+      }
+    ]
+  },
+  {
+    "topic": "internal monitoring failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.8,
+    "average_duration_hours": 0.8,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2331EFD78BF3B1CAB747",
+        "duration_hours": 0.8,
+        "title": "Detect Outage - Customer Impact Assessment"
+      }
+    ]
+  },
+  {
+    "topic": "hipaa audit prep",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "meetings": [
+      {
+        "meeting_id": "01KQ85D10E82A26A8F754FB8",
+        "duration_hours": 0.56,
+        "title": "Aegis / Bridgeport Health - Compliance Review"
+      }
+    ]
+  },
+  {
+    "topic": "evidence management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "meetings": [
+      {
+        "meeting_id": "01KQ85D10E82A26A8F754FB8",
+        "duration_hours": 0.56,
+        "title": "Aegis / Bridgeport Health - Compliance Review"
+      }
+    ]
+  },
+  {
+    "topic": "reporting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "meetings": [
+      {
+        "meeting_id": "01KQ85D10E82A26A8F754FB8",
+        "duration_hours": 0.56,
+        "title": "Aegis / Bridgeport Health - Compliance Review"
+      }
+    ]
+  },
+  {
+    "topic": "role management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ65D43540846FA994B6C4",
+        "duration_hours": 0.66,
+        "title": "Aegis / Frostbyte AI - Product Feedback"
+      }
+    ]
+  },
+  {
+    "topic": "session timeout policy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ65D43540846FA994B6C4",
+        "duration_hours": 0.66,
+        "title": "Aegis / Frostbyte AI - Product Feedback"
+      }
+    ]
+  },
+  {
+    "topic": "infrastructure deployment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.49,
+    "average_duration_hours": 0.49,
+    "meetings": [
+      {
+        "meeting_id": "01KQ68FB3E9E60C4477CDAB4",
+        "duration_hours": 0.49,
+        "title": "Comply v2 - GA Deployment Plan"
+      }
+    ]
+  },
+  {
+    "topic": "qa and testing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.49,
+    "average_duration_hours": 0.49,
+    "meetings": [
+      {
+        "meeting_id": "01KQ68FB3E9E60C4477CDAB4",
+        "duration_hours": 0.49,
+        "title": "Comply v2 - GA Deployment Plan"
+      }
+    ]
+  },
+  {
+    "topic": "observability and alerting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.49,
+    "average_duration_hours": 0.49,
+    "meetings": [
+      {
+        "meeting_id": "01KQ68FB3E9E60C4477CDAB4",
+        "duration_hours": 0.49,
+        "title": "Comply v2 - GA Deployment Plan"
+      }
+    ]
+  },
+  {
+    "topic": "rollback planning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.49,
+    "average_duration_hours": 0.49,
+    "meetings": [
+      {
+        "meeting_id": "01KQ68FB3E9E60C4477CDAB4",
+        "duration_hours": 0.49,
+        "title": "Comply v2 - GA Deployment Plan"
+      }
+    ]
+  },
+  {
+    "topic": "bug fix",
+    "meeting_count": 1,
+    "total_duration_hours": 0.42,
+    "average_duration_hours": 0.42,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5BB8521F99E55470206E",
+        "duration_hours": 0.42,
+        "title": "Detect Team - Sprint Planning"
+      }
+    ]
+  },
+  {
+    "topic": "architecture",
+    "meeting_count": 1,
+    "total_duration_hours": 0.42,
+    "average_duration_hours": 0.42,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5BB8521F99E55470206E",
+        "duration_hours": 0.42,
+        "title": "Detect Team - Sprint Planning"
+      }
+    ]
+  },
+  {
+    "topic": "ingestion pipeline",
+    "meeting_count": 1,
+    "total_duration_hours": 0.42,
+    "average_duration_hours": 0.42,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5BB8521F99E55470206E",
+        "duration_hours": 0.42,
+        "title": "Detect Team - Sprint Planning"
+      }
+    ]
+  },
+  {
+    "topic": "alert deduplication",
+    "meeting_count": 1,
+    "total_duration_hours": 0.42,
+    "average_duration_hours": 0.42,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5BB8521F99E55470206E",
+        "duration_hours": 0.42,
+        "title": "Detect Team - Sprint Planning"
+      }
+    ]
+  },
+  {
+    "topic": "qa",
+    "meeting_count": 1,
+    "total_duration_hours": 0.42,
+    "average_duration_hours": 0.42,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5BB8521F99E55470206E",
+        "duration_hours": 0.42,
+        "title": "Detect Team - Sprint Planning"
+      }
+    ]
+  },
+  {
+    "topic": "access control",
+    "meeting_count": 1,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.61,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1267C6AA7D9B3125FEC8",
+        "duration_hours": 0.61,
+        "title": "SOC 2 Audit Preparation - Internal"
+      }
+    ]
+  },
+  {
+    "topic": "change management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.61,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1267C6AA7D9B3125FEC8",
+        "duration_hours": 0.61,
+        "title": "SOC 2 Audit Preparation - Internal"
+      }
+    ]
+  },
+  {
+    "topic": "incident tracking",
+    "meeting_count": 1,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.61,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1267C6AA7D9B3125FEC8",
+        "duration_hours": 0.61,
+        "title": "SOC 2 Audit Preparation - Internal"
+      }
+    ]
+  },
+  {
+    "topic": "vendor management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.61,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1267C6AA7D9B3125FEC8",
+        "duration_hours": 0.61,
+        "title": "SOC 2 Audit Preparation - Internal"
+      }
+    ]
+  },
+  {
+    "topic": "security training",
+    "meeting_count": 1,
+    "total_duration_hours": 0.61,
+    "average_duration_hours": 0.61,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1267C6AA7D9B3125FEC8",
+        "duration_hours": 0.61,
+        "title": "SOC 2 Audit Preparation - Internal"
+      }
+    ]
+  },
+  {
+    "topic": "proof of concept",
+    "meeting_count": 1,
+    "total_duration_hours": 0.82,
+    "average_duration_hours": 0.82,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3BD8DEEBC7FECD107F0F",
+        "duration_hours": 0.82,
+        "title": "Aegis / Blackridge Investments - HIPAA Compliance Review"
+      }
+    ]
+  },
+  {
+    "topic": "audit automation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.82,
+    "average_duration_hours": 0.82,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3BD8DEEBC7FECD107F0F",
+        "duration_hours": 0.82,
+        "title": "Aegis / Blackridge Investments - HIPAA Compliance Review"
+      }
+    ]
+  },
+  {
+    "topic": "custom reporting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9A6BE09D73A9BB5798C7",
+        "duration_hours": 0.23,
+        "title": "Support Case #3615 - Nimbus Platform Custom Report Request"
+      }
+    ]
+  },
+  {
+    "topic": "compliance frameworks",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9A6BE09D73A9BB5798C7",
+        "duration_hours": 0.23,
+        "title": "Support Case #3615 - Nimbus Platform Custom Report Request"
+      }
+    ]
+  },
+  {
+    "topic": "ldap sync failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ6A5CEAAFFBE3B0099E75",
+        "duration_hours": 0.35,
+        "title": "Support Case #6539 - Steelpoint Manufacturing LDAP Sync Failures"
+      }
+    ]
+  },
+  {
+    "topic": "ssl certificate",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ6A5CEAAFFBE3B0099E75",
+        "duration_hours": 0.35,
+        "title": "Support Case #6539 - Steelpoint Manufacturing LDAP Sync Failures"
+      }
+    ]
+  },
+  {
+    "topic": "active directory",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ6A5CEAAFFBE3B0099E75",
+        "duration_hours": 0.35,
+        "title": "Support Case #6539 - Steelpoint Manufacturing LDAP Sync Failures"
+      }
+    ]
+  },
+  {
+    "topic": "product visibility",
+    "meeting_count": 1,
+    "total_duration_hours": 0.36,
+    "average_duration_hours": 0.36,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3CE40428CCC5FF433FFC",
+        "duration_hours": 0.36,
+        "title": "Detect Outage - Post-Incident Review"
+      }
+    ]
+  },
+  {
+    "topic": "circuit breaker implementation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.31,
+    "average_duration_hours": 0.31,
+    "meetings": [
+      {
+        "meeting_id": "01KQF9600A904ADE8605B3F0",
+        "duration_hours": 0.31,
+        "title": "Detect Team - Reliability Sprint Retro"
+      }
+    ]
+  },
+  {
+    "topic": "monitoring gaps",
+    "meeting_count": 1,
+    "total_duration_hours": 0.31,
+    "average_duration_hours": 0.31,
+    "meetings": [
+      {
+        "meeting_id": "01KQF9600A904ADE8605B3F0",
+        "duration_hours": 0.31,
+        "title": "Detect Team - Reliability Sprint Retro"
+      }
+    ]
+  },
+  {
+    "topic": "knowledge sharing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.31,
+    "average_duration_hours": 0.31,
+    "meetings": [
+      {
+        "meeting_id": "01KQF9600A904ADE8605B3F0",
+        "duration_hours": 0.31,
+        "title": "Detect Team - Reliability Sprint Retro"
+      }
+    ]
+  },
+  {
+    "topic": "custom compliance templates",
+    "meeting_count": 1,
+    "total_duration_hours": 0.15,
+    "average_duration_hours": 0.15,
+    "meetings": [
+      {
+        "meeting_id": "01KQ92EA85FE4C537400227D",
+        "duration_hours": 0.15,
+        "title": "Support Case #8811 - Blackridge Investments Custom Compliance Template"
+      }
+    ]
+  },
+  {
+    "topic": "api integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.15,
+    "average_duration_hours": 0.15,
+    "meetings": [
+      {
+        "meeting_id": "01KQ92EA85FE4C537400227D",
+        "duration_hours": 0.15,
+        "title": "Support Case #8811 - Blackridge Investments Custom Compliance Template"
+      }
+    ]
+  },
+  {
+    "topic": "design review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.53,
+    "average_duration_hours": 0.53,
+    "meetings": [
+      {
+        "meeting_id": "01KQB3B16F255B65F39597D0",
+        "duration_hours": 0.53,
+        "title": "Comply v2 - Design Review"
+      }
+    ]
+  },
+  {
+    "topic": "pdf export",
+    "meeting_count": 1,
+    "total_duration_hours": 0.53,
+    "average_duration_hours": 0.53,
+    "meetings": [
+      {
+        "meeting_id": "01KQB3B16F255B65F39597D0",
+        "duration_hours": 0.53,
+        "title": "Comply v2 - Design Review"
+      }
+    ]
+  },
+  {
+    "topic": "performance testing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.53,
+    "average_duration_hours": 0.53,
+    "meetings": [
+      {
+        "meeting_id": "01KQB3B16F255B65F39597D0",
+        "duration_hours": 0.53,
+        "title": "Comply v2 - Design Review"
+      }
+    ]
+  },
+  {
+    "topic": "detect pipeline failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "meetings": [
+      {
+        "meeting_id": "01KQ7BF0D56037FF89DC89B6",
+        "duration_hours": 0.17,
+        "title": "Support Case #3266 - Trailhead Marketplace Detect Alerts Not Firing"
+      }
+    ]
+  },
+  {
+    "topic": "pci compliance",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "meetings": [
+      {
+        "meeting_id": "01KQ7BF0D56037FF89DC89B6",
+        "duration_hours": 0.17,
+        "title": "Support Case #3266 - Trailhead Marketplace Detect Alerts Not Firing"
+      }
+    ]
+  },
+  {
+    "topic": "fraud monitoring",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "meetings": [
+      {
+        "meeting_id": "01KQ7BF0D56037FF89DC89B6",
+        "duration_hours": 0.17,
+        "title": "Support Case #3266 - Trailhead Marketplace Detect Alerts Not Firing"
+      }
+    ]
+  },
+  {
+    "topic": "quarterly planning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "meetings": [
+      {
+        "meeting_id": "01KQAC572C34475A8791F2C3",
+        "duration_hours": 0.51,
+        "title": "Protect Team - Quarterly Planning"
+      }
+    ]
+  },
+  {
+    "topic": "incremental backup performance",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "meetings": [
+      {
+        "meeting_id": "01KQAC572C34475A8791F2C3",
+        "duration_hours": 0.51,
+        "title": "Protect Team - Quarterly Planning"
+      }
+    ]
+  },
+  {
+    "topic": "restore ux improvement",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "meetings": [
+      {
+        "meeting_id": "01KQAC572C34475A8791F2C3",
+        "duration_hours": 0.51,
+        "title": "Protect Team - Quarterly Planning"
+      }
+    ]
+  },
+  {
+    "topic": "multi-region replication",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "meetings": [
+      {
+        "meeting_id": "01KQAC572C34475A8791F2C3",
+        "duration_hours": 0.51,
+        "title": "Protect Team - Quarterly Planning"
+      }
+    ]
+  },
+  {
+    "topic": "canary deployment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "meetings": [
+      {
+        "meeting_id": "01KQAC572C34475A8791F2C3",
+        "duration_hours": 0.51,
+        "title": "Protect Team - Quarterly Planning"
+      }
+    ]
+  },
+  {
+    "topic": "tech debt",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "meetings": [
+      {
+        "meeting_id": "01KQAC572C34475A8791F2C3",
+        "duration_hours": 0.51,
+        "title": "Protect Team - Quarterly Planning"
+      }
+    ]
+  },
+  {
+    "topic": "quarterly business review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "meetings": [
+      {
+        "meeting_id": "01KQA502E222E2A60330237B",
+        "duration_hours": 0.69,
+        "title": "Aegis / Pineridge Systems - Q1 Business Review"
+      }
+    ]
+  },
+  {
+    "topic": "disaster recovery",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "meetings": [
+      {
+        "meeting_id": "01KQA502E222E2A60330237B",
+        "duration_hours": 0.69,
+        "title": "Aegis / Pineridge Systems - Q1 Business Review"
+      }
+    ]
+  },
+  {
+    "topic": "detection tuning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.6,
+    "average_duration_hours": 0.6,
+    "meetings": [
+      {
+        "meeting_id": "01KQ8C5A044F54EE1774D53C",
+        "duration_hours": 0.6,
+        "title": "Aegis / Helix Data - Post-Incident Review"
+      }
+    ]
+  },
+  {
+    "topic": "api rate limits",
+    "meeting_count": 1,
+    "total_duration_hours": 0.81,
+    "average_duration_hours": 0.81,
+    "meetings": [
+      {
+        "meeting_id": "01KQ410FB7E434BA3F99EE7D",
+        "duration_hours": 0.81,
+        "title": "Aegis / Axiom Labs - Multi-Year Renewal"
+      }
+    ]
+  },
+  {
+    "topic": "granular restore",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "meetings": [
+      {
+        "meeting_id": "01KQ25D8AED944B5D2A9FF60",
+        "duration_hours": 0.32,
+        "title": "Support Case #1514 - Meridian Capital Granular Restore Request"
+      }
+    ]
+  },
+  {
+    "topic": "rto compliance",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "meetings": [
+      {
+        "meeting_id": "01KQ25D8AED944B5D2A9FF60",
+        "duration_hours": 0.32,
+        "title": "Support Case #1514 - Meridian Capital Granular Restore Request"
+      }
+    ]
+  },
+  {
+    "topic": "aws ebs",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "meetings": [
+      {
+        "meeting_id": "01KQ25D8AED944B5D2A9FF60",
+        "duration_hours": 0.32,
+        "title": "Support Case #1514 - Meridian Capital Granular Restore Request"
+      }
+    ]
+  },
+  {
+    "topic": "service credit",
+    "meeting_count": 1,
+    "total_duration_hours": 0.22,
+    "average_duration_hours": 0.22,
+    "meetings": [
+      {
+        "meeting_id": "01KQEDB92E33CF9945A7F71B",
+        "duration_hours": 0.22,
+        "title": "URGENT: Cobalt Software - Aegis Detect Dashboard Down"
+      }
+    ]
+  },
+  {
+    "topic": "seat overage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0C1280EDA4E70AAD7C35",
+        "duration_hours": 0.4,
+        "title": "Support Case #9279 - Summit Trust Billing Inquiry"
+      }
+    ]
+  },
+  {
+    "topic": "migration cleanup",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0C1280EDA4E70AAD7C35",
+        "duration_hours": 0.4,
+        "title": "Support Case #9279 - Summit Trust Billing Inquiry"
+      }
+    ]
+  },
+  {
+    "topic": "billing adjustment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0C1280EDA4E70AAD7C35",
+        "duration_hours": 0.4,
+        "title": "Support Case #9279 - Summit Trust Billing Inquiry"
+      }
+    ]
+  },
+  {
+    "topic": "provisioning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0C1280EDA4E70AAD7C35",
+        "duration_hours": 0.4,
+        "title": "Support Case #9279 - Summit Trust Billing Inquiry"
+      }
+    ]
+  },
+  {
+    "topic": "regulatory compliance",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQBBF753B44DE677670E6D",
+        "duration_hours": 0.28,
+        "title": "Support Case #6147 - Summit Trust Detect Alert Delays"
+      }
+    ]
+  },
+  {
+    "topic": "infrastructure rebalancing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQBBF753B44DE677670E6D",
+        "duration_hours": 0.28,
+        "title": "Support Case #6147 - Summit Trust Detect Alert Delays"
+      }
+    ]
+  },
+  {
+    "topic": "product gap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQBBF753B44DE677670E6D",
+        "duration_hours": 0.28,
+        "title": "Support Case #6147 - Summit Trust Detect Alert Delays"
+      }
+    ]
+  },
+  {
+    "topic": "contract renewal",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ45F6F7349D0A620571F1",
+        "duration_hours": 0.35,
+        "title": "Aegis / Brightpath Commerce - Competitive Evaluation"
+      }
+    ]
+  },
+  {
+    "topic": "sso configuration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.54,
+    "average_duration_hours": 0.54,
+    "meetings": [
+      {
+        "meeting_id": "01KQC3A2EBC501837E973B16",
+        "duration_hours": 0.54,
+        "title": "Aegis / Frostbyte AI - Identity Module Setup"
+      }
+    ]
+  },
+  {
+    "topic": "mfa policy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.54,
+    "average_duration_hours": 0.54,
+    "meetings": [
+      {
+        "meeting_id": "01KQC3A2EBC501837E973B16",
+        "duration_hours": 0.54,
+        "title": "Aegis / Frostbyte AI - Identity Module Setup"
+      }
+    ]
+  },
+  {
+    "topic": "contractor access controls",
+    "meeting_count": 1,
+    "total_duration_hours": 0.54,
+    "average_duration_hours": 0.54,
+    "meetings": [
+      {
+        "meeting_id": "01KQC3A2EBC501837E973B16",
+        "duration_hours": 0.54,
+        "title": "Aegis / Frostbyte AI - Identity Module Setup"
+      }
+    ]
+  },
+  {
+    "topic": "okta migration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.54,
+    "average_duration_hours": 0.54,
+    "meetings": [
+      {
+        "meeting_id": "01KQC3A2EBC501837E973B16",
+        "duration_hours": 0.54,
+        "title": "Aegis / Frostbyte AI - Identity Module Setup"
+      }
+    ]
+  },
+  {
+    "topic": "invoice overage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.21,
+    "average_duration_hours": 0.21,
+    "meetings": [
+      {
+        "meeting_id": "01KQ773D68723289E4A98889",
+        "duration_hours": 0.21,
+        "title": "Support Case #7572 - Brightpath Commerce Invoice Discrepancy"
+      }
+    ]
+  },
+  {
+    "topic": "backup policy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.21,
+    "average_duration_hours": 0.21,
+    "meetings": [
+      {
+        "meeting_id": "01KQ773D68723289E4A98889",
+        "duration_hours": 0.21,
+        "title": "Support Case #7572 - Brightpath Commerce Invoice Discrepancy"
+      }
+    ]
+  },
+  {
+    "topic": "account management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.21,
+    "average_duration_hours": 0.21,
+    "meetings": [
+      {
+        "meeting_id": "01KQ773D68723289E4A98889",
+        "duration_hours": 0.21,
+        "title": "Support Case #7572 - Brightpath Commerce Invoice Discrepancy"
+      }
+    ]
+  },
+  {
+    "topic": "usage monitoring",
+    "meeting_count": 1,
+    "total_duration_hours": 0.21,
+    "average_duration_hours": 0.21,
+    "meetings": [
+      {
+        "meeting_id": "01KQ773D68723289E4A98889",
+        "duration_hours": 0.21,
+        "title": "Support Case #7572 - Brightpath Commerce Invoice Discrepancy"
+      }
+    ]
+  },
+  {
+    "topic": "shared workstation session management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQCA6EA8B603EBB6C9FE34",
+        "duration_hours": 0.48,
+        "title": "Aegis / Ridgeline Logistics - Identity Roadmap Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "mfa policy exceptions",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQCA6EA8B603EBB6C9FE34",
+        "duration_hours": 0.48,
+        "title": "Aegis / Ridgeline Logistics - Identity Roadmap Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "sso integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQCA6EA8B603EBB6C9FE34",
+        "duration_hours": 0.48,
+        "title": "Aegis / Ridgeline Logistics - Identity Roadmap Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "rbac enhancements",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQCA6EA8B603EBB6C9FE34",
+        "duration_hours": 0.48,
+        "title": "Aegis / Ridgeline Logistics - Identity Roadmap Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "throughput degradation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "meetings": [
+      {
+        "meeting_id": "01KQA7DFCE1285F52192B34B",
+        "duration_hours": 0.47,
+        "title": "Support Case #9856 - Silverline Brands Backup Window Exceeded"
+      }
+    ]
+  },
+  {
+    "topic": "platform incident",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "meetings": [
+      {
+        "meeting_id": "01KQA7DFCE1285F52192B34B",
+        "duration_hours": 0.47,
+        "title": "Support Case #9856 - Silverline Brands Backup Window Exceeded"
+      }
+    ]
+  },
+  {
+    "topic": "sql server",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "meetings": [
+      {
+        "meeting_id": "01KQA7DFCE1285F52192B34B",
+        "duration_hours": 0.47,
+        "title": "Support Case #9856 - Silverline Brands Backup Window Exceeded"
+      }
+    ]
+  },
+  {
+    "topic": "agent update",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "meetings": [
+      {
+        "meeting_id": "01KQA7DFCE1285F52192B34B",
+        "duration_hours": 0.47,
+        "title": "Support Case #9856 - Silverline Brands Backup Window Exceeded"
+      }
+    ]
+  },
+  {
+    "topic": "configuration review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "meetings": [
+      {
+        "meeting_id": "01KQC1267BEB344076DD7656",
+        "duration_hours": 0.59,
+        "title": "Aegis / Ironclad Financial - Account Recovery Check-in"
+      }
+    ]
+  },
+  {
+    "topic": "provisioning sync delay",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQC166F678CBA584AAFF8B",
+        "duration_hours": 0.34,
+        "title": "Support Case #7615 - Crestline Wealth Group Policy Sync Delay"
+      }
+    ]
+  },
+  {
+    "topic": "identity policy propagation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQC166F678CBA584AAFF8B",
+        "duration_hours": 0.34,
+        "title": "Support Case #7615 - Crestline Wealth Group Policy Sync Delay"
+      }
+    ]
+  },
+  {
+    "topic": "shared cluster performance",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQC166F678CBA584AAFF8B",
+        "duration_hours": 0.34,
+        "title": "Support Case #7615 - Crestline Wealth Group Policy Sync Delay"
+      }
+    ]
+  },
+  {
+    "topic": "compliance requirements",
+    "meeting_count": 1,
+    "total_duration_hours": 0.34,
+    "average_duration_hours": 0.34,
+    "meetings": [
+      {
+        "meeting_id": "01KQC166F678CBA584AAFF8B",
+        "duration_hours": 0.34,
+        "title": "Support Case #7615 - Crestline Wealth Group Policy Sync Delay"
+      }
+    ]
+  },
+  {
+    "topic": "service credits",
+    "meeting_count": 1,
+    "total_duration_hours": 0.19,
+    "average_duration_hours": 0.19,
+    "meetings": [
+      {
+        "meeting_id": "01KQ325BDEDEE927D2970775",
+        "duration_hours": 0.19,
+        "title": "Support Case #5889 - Ridgeline Logistics Detect Latency Issues"
+      }
+    ]
+  },
+  {
+    "topic": "api outage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQDD5172176D02DB51360A",
+        "duration_hours": 0.35,
+        "title": "Support Case #3286 - Vanta Health Systems API Integration Error"
+      }
+    ]
+  },
+  {
+    "topic": "healthcare data",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQDD5172176D02DB51360A",
+        "duration_hours": 0.35,
+        "title": "Support Case #3286 - Vanta Health Systems API Integration Error"
+      }
+    ]
+  },
+  {
+    "topic": "product release",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56786DD1E8A1BF174FDD",
+        "duration_hours": 0.43,
+        "title": "Support Case #1993 - Forge Industries Comply v2 Early Access Question"
+      }
+    ]
+  },
+  {
+    "topic": "upgrade migration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56786DD1E8A1BF174FDD",
+        "duration_hours": 0.43,
+        "title": "Support Case #1993 - Forge Industries Comply v2 Early Access Question"
+      }
+    ]
+  },
+  {
+    "topic": "compliance roadmap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.81,
+    "average_duration_hours": 0.81,
+    "meetings": [
+      {
+        "meeting_id": "01KQAEA50436D047BC39CFC7",
+        "duration_hours": 0.81,
+        "title": "Aegis / Crestline Wealth - Account Review"
+      }
+    ]
+  },
+  {
+    "topic": "data backup",
+    "meeting_count": 1,
+    "total_duration_hours": 0.81,
+    "average_duration_hours": 0.81,
+    "meetings": [
+      {
+        "meeting_id": "01KQAEA50436D047BC39CFC7",
+        "duration_hours": 0.81,
+        "title": "Aegis / Crestline Wealth - Account Review"
+      }
+    ]
+  },
+  {
+    "topic": "threat detection",
+    "meeting_count": 1,
+    "total_duration_hours": 0.81,
+    "average_duration_hours": 0.81,
+    "meetings": [
+      {
+        "meeting_id": "01KQAEA50436D047BC39CFC7",
+        "duration_hours": 0.81,
+        "title": "Aegis / Crestline Wealth - Account Review"
+      }
+    ]
+  },
+  {
+    "topic": "support issue",
+    "meeting_count": 1,
+    "total_duration_hours": 0.81,
+    "average_duration_hours": 0.81,
+    "meetings": [
+      {
+        "meeting_id": "01KQAEA50436D047BC39CFC7",
+        "duration_hours": 0.81,
+        "title": "Aegis / Crestline Wealth - Account Review"
+      }
+    ]
+  },
+  {
+    "topic": "hybrid backup strategy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.72,
+    "average_duration_hours": 0.72,
+    "meetings": [
+      {
+        "meeting_id": "01KQA1AFDC1306A000B0C7D9",
+        "duration_hours": 0.72,
+        "title": "Aegis / Vanta Health Systems - Backup Strategy Workshop"
+      }
+    ]
+  },
+  {
+    "topic": "disaster recovery testing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.72,
+    "average_duration_hours": 0.72,
+    "meetings": [
+      {
+        "meeting_id": "01KQA1AFDC1306A000B0C7D9",
+        "duration_hours": 0.72,
+        "title": "Aegis / Vanta Health Systems - Backup Strategy Workshop"
+      }
+    ]
+  },
+  {
+    "topic": "data retention policies",
+    "meeting_count": 1,
+    "total_duration_hours": 0.72,
+    "average_duration_hours": 0.72,
+    "meetings": [
+      {
+        "meeting_id": "01KQA1AFDC1306A000B0C7D9",
+        "duration_hours": 0.72,
+        "title": "Aegis / Vanta Health Systems - Backup Strategy Workshop"
+      }
+    ]
+  },
+  {
+    "topic": "healthcare data management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.72,
+    "average_duration_hours": 0.72,
+    "meetings": [
+      {
+        "meeting_id": "01KQA1AFDC1306A000B0C7D9",
+        "duration_hours": 0.72,
+        "title": "Aegis / Vanta Health Systems - Backup Strategy Workshop"
+      }
+    ]
+  },
+  {
+    "topic": "aws s3 connector",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3C837D7EF689408DCF95",
+        "duration_hours": 0.32,
+        "title": "Support Case #2638 - Pineridge Systems CloudPrime S3 Backup Connector"
+      }
+    ]
+  },
+  {
+    "topic": "403 error",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3C837D7EF689408DCF95",
+        "duration_hours": 0.32,
+        "title": "Support Case #2638 - Pineridge Systems CloudPrime S3 Backup Connector"
+      }
+    ]
+  },
+  {
+    "topic": "iam permissions",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3C837D7EF689408DCF95",
+        "duration_hours": 0.32,
+        "title": "Support Case #2638 - Pineridge Systems CloudPrime S3 Backup Connector"
+      }
+    ]
+  },
+  {
+    "topic": "service control policies",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3C837D7EF689408DCF95",
+        "duration_hours": 0.32,
+        "title": "Support Case #2638 - Pineridge Systems CloudPrime S3 Backup Connector"
+      }
+    ]
+  },
+  {
+    "topic": "connector configuration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.32,
+    "average_duration_hours": 0.32,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3C837D7EF689408DCF95",
+        "duration_hours": 0.32,
+        "title": "Support Case #2638 - Pineridge Systems CloudPrime S3 Backup Connector"
+      }
+    ]
+  },
+  {
+    "topic": "api rate limiting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1DE954A807A5D2653175",
+        "duration_hours": 0.66,
+        "title": "Comply v2 - Launch Readiness Review"
+      }
+    ]
+  },
+  {
+    "topic": "documentation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1DE954A807A5D2653175",
+        "duration_hours": 0.66,
+        "title": "Comply v2 - Launch Readiness Review"
+      }
+    ]
+  },
+  {
+    "topic": "incident impact",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1DE954A807A5D2653175",
+        "duration_hours": 0.66,
+        "title": "Comply v2 - Launch Readiness Review"
+      }
+    ]
+  },
+  {
+    "topic": "vendor review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.72,
+    "average_duration_hours": 0.72,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2217B066855A3B7814CB",
+        "duration_hours": 0.72,
+        "title": "Aegis / Meridian Capital - Service Reliability Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "adoption metrics",
+    "meeting_count": 1,
+    "total_duration_hours": 0.52,
+    "average_duration_hours": 0.52,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9BCA1794C9472726FFAD",
+        "duration_hours": 0.52,
+        "title": "Comply v2 - Adoption Metrics Review"
+      }
+    ]
+  },
+  {
+    "topic": "cross-sell",
+    "meeting_count": 1,
+    "total_duration_hours": 0.52,
+    "average_duration_hours": 0.52,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9BCA1794C9472726FFAD",
+        "duration_hours": 0.52,
+        "title": "Comply v2 - Adoption Metrics Review"
+      }
+    ]
+  },
+  {
+    "topic": "gdpr roadmap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.52,
+    "average_duration_hours": 0.52,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9BCA1794C9472726FFAD",
+        "duration_hours": 0.52,
+        "title": "Comply v2 - Adoption Metrics Review"
+      }
+    ]
+  },
+  {
+    "topic": "customer feedback",
+    "meeting_count": 1,
+    "total_duration_hours": 0.52,
+    "average_duration_hours": 0.52,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9BCA1794C9472726FFAD",
+        "duration_hours": 0.52,
+        "title": "Comply v2 - Adoption Metrics Review"
+      }
+    ]
+  },
+  {
+    "topic": "threat monitoring failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2D93184912F0147315E7",
+        "duration_hours": 0.35,
+        "title": "URGENT: Blackridge Investments - Complete Loss of Threat Visibility"
+      }
+    ]
+  },
+  {
+    "topic": "incident escalation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2D93184912F0147315E7",
+        "duration_hours": 0.35,
+        "title": "URGENT: Blackridge Investments - Complete Loss of Threat Visibility"
+      }
+    ]
+  },
+  {
+    "topic": "proactive communication failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2D93184912F0147315E7",
+        "duration_hours": 0.35,
+        "title": "URGENT: Blackridge Investments - Complete Loss of Threat Visibility"
+      }
+    ]
+  },
+  {
+    "topic": "deployment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.71,
+    "average_duration_hours": 0.71,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4D01DCB15C69672AB5AF",
+        "duration_hours": 0.71,
+        "title": "Aegis / Clearwater Medical - Comply v2 Deployment Kickoff"
+      }
+    ]
+  },
+  {
+    "topic": "trust recovery",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "meetings": [
+      {
+        "meeting_id": "01KQ6CAA850EAFDC48B52846",
+        "duration_hours": 0.56,
+        "title": "Aegis / Ironworks Corp - Vendor Comparison Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "sla negotiation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "meetings": [
+      {
+        "meeting_id": "01KQ6CAA850EAFDC48B52846",
+        "duration_hours": 0.56,
+        "title": "Aegis / Ironworks Corp - Vendor Comparison Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "pipeline architecture",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4EE836687F95080D92AB",
+        "duration_hours": 0.43,
+        "title": "Detect Team - Sprint Planning"
+      }
+    ]
+  },
+  {
+    "topic": "single point of failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4EE836687F95080D92AB",
+        "duration_hours": 0.43,
+        "title": "Detect Team - Sprint Planning"
+      }
+    ]
+  },
+  {
+    "topic": "ci/cd improvement",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4EE836687F95080D92AB",
+        "duration_hours": 0.43,
+        "title": "Detect Team - Sprint Planning"
+      }
+    ]
+  },
+  {
+    "topic": "capacity planning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4EE836687F95080D92AB",
+        "duration_hours": 0.43,
+        "title": "Detect Team - Sprint Planning"
+      }
+    ]
+  },
+  {
+    "topic": "identity deployment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5AFAE8264DDC0ED2AE7F",
+        "duration_hours": 0.59,
+        "title": "Aegis / Crestline Wealth - Identity Module Deployment"
+      }
+    ]
+  },
+  {
+    "topic": "privileged access management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5AFAE8264DDC0ED2AE7F",
+        "duration_hours": 0.59,
+        "title": "Aegis / Crestline Wealth - Identity Module Deployment"
+      }
+    ]
+  },
+  {
+    "topic": "mfa migration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5AFAE8264DDC0ED2AE7F",
+        "duration_hours": 0.59,
+        "title": "Aegis / Crestline Wealth - Identity Module Deployment"
+      }
+    ]
+  },
+  {
+    "topic": "compliance audit",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5AFAE8264DDC0ED2AE7F",
+        "duration_hours": 0.59,
+        "title": "Aegis / Crestline Wealth - Identity Module Deployment"
+      }
+    ]
+  },
+  {
+    "topic": "entra id integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5AFAE8264DDC0ED2AE7F",
+        "duration_hours": 0.59,
+        "title": "Aegis / Crestline Wealth - Identity Module Deployment"
+      }
+    ]
+  },
+  {
+    "topic": "upsell",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "meetings": [
+      {
+        "meeting_id": "01KQD4D9DEBA2D55AC2AA9F5",
+        "duration_hours": 0.47,
+        "title": "Aegis / Keystone Health - Renewal Planning"
+      }
+    ]
+  },
+  {
+    "topic": "technical incident",
+    "meeting_count": 1,
+    "total_duration_hours": 0.47,
+    "average_duration_hours": 0.47,
+    "meetings": [
+      {
+        "meeting_id": "01KQD4D9DEBA2D55AC2AA9F5",
+        "duration_hours": 0.47,
+        "title": "Aegis / Keystone Health - Renewal Planning"
+      }
+    ]
+  },
+  {
+    "topic": "incident post-mortem",
+    "meeting_count": 1,
+    "total_duration_hours": 0.9,
+    "average_duration_hours": 0.9,
+    "meetings": [
+      {
+        "meeting_id": "01KQFFC0F889AE8CFEE7A00D",
+        "duration_hours": 0.9,
+        "title": "Aegis / Blackridge Investments - Renewal Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "product expansion",
+    "meeting_count": 1,
+    "total_duration_hours": 0.9,
+    "average_duration_hours": 0.9,
+    "meetings": [
+      {
+        "meeting_id": "01KQFFC0F889AE8CFEE7A00D",
+        "duration_hours": 0.9,
+        "title": "Aegis / Blackridge Investments - Renewal Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "early access",
+    "meeting_count": 1,
+    "total_duration_hours": 0.9,
+    "average_duration_hours": 0.9,
+    "meetings": [
+      {
+        "meeting_id": "01KQFFC0F889AE8CFEE7A00D",
+        "duration_hours": 0.9,
+        "title": "Aegis / Blackridge Investments - Renewal Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "compliance automation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2B4878EC7B3EE5547007",
+        "duration_hours": 0.39,
+        "title": "Aegis / Stratos Cloud - Audit Preparation"
+      }
+    ]
+  },
+  {
+    "topic": "platform integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "meetings": [
+      {
+        "meeting_id": "01KQ2B4878EC7B3EE5547007",
+        "duration_hours": 0.39,
+        "title": "Aegis / Stratos Cloud - Audit Preparation"
+      }
+    ]
+  },
+  {
+    "topic": "soc 2 type ii audit",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "meetings": [
+      {
+        "meeting_id": "01KQFEEFFF8E80B0DFD10880",
+        "duration_hours": 0.67,
+        "title": "SOC 2 Type II - Final Review"
+      }
+    ]
+  },
+  {
+    "topic": "audit evidence packaging",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "meetings": [
+      {
+        "meeting_id": "01KQFEEFFF8E80B0DFD10880",
+        "duration_hours": 0.67,
+        "title": "SOC 2 Type II - Final Review"
+      }
+    ]
+  },
+  {
+    "topic": "product dogfooding",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "meetings": [
+      {
+        "meeting_id": "01KQFEEFFF8E80B0DFD10880",
+        "duration_hours": 0.67,
+        "title": "SOC 2 Type II - Final Review"
+      }
+    ]
+  },
+  {
+    "topic": "customer renewals",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "meetings": [
+      {
+        "meeting_id": "01KQFEEFFF8E80B0DFD10880",
+        "duration_hours": 0.67,
+        "title": "SOC 2 Type II - Final Review"
+      }
+    ]
+  },
+  {
+    "topic": "post-mortem follow-up",
+    "meeting_count": 1,
+    "total_duration_hours": 0.75,
+    "average_duration_hours": 0.75,
+    "meetings": [
+      {
+        "meeting_id": "01KQ445B1B5B890316C9E300",
+        "duration_hours": 0.75,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "compliance bug",
+    "meeting_count": 1,
+    "total_duration_hours": 0.75,
+    "average_duration_hours": 0.75,
+    "meetings": [
+      {
+        "meeting_id": "01KQ445B1B5B890316C9E300",
+        "duration_hours": 0.75,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "load testing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.75,
+    "average_duration_hours": 0.75,
+    "meetings": [
+      {
+        "meeting_id": "01KQ445B1B5B890316C9E300",
+        "duration_hours": 0.75,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "runbook",
+    "meeting_count": 1,
+    "total_duration_hours": 0.75,
+    "average_duration_hours": 0.75,
+    "meetings": [
+      {
+        "meeting_id": "01KQ445B1B5B890316C9E300",
+        "duration_hours": 0.75,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "audit readiness",
+    "meeting_count": 1,
+    "total_duration_hours": 0.84,
+    "average_duration_hours": 0.84,
+    "meetings": [
+      {
+        "meeting_id": "01KQ45C0AD36B351A3571940",
+        "duration_hours": 0.84,
+        "title": "Aegis / Silverline Brands - Comply v2 Early Access Demo"
+      }
+    ]
+  },
+  {
+    "topic": "product integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.84,
+    "average_duration_hours": 0.84,
+    "meetings": [
+      {
+        "meeting_id": "01KQ45C0AD36B351A3571940",
+        "duration_hours": 0.84,
+        "title": "Aegis / Silverline Brands - Comply v2 Early Access Demo"
+      }
+    ]
+  },
+  {
+    "topic": "scim / provisioning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.79,
+    "average_duration_hours": 0.79,
+    "meetings": [
+      {
+        "meeting_id": "01KQ31ED026F745FE2A55CCD",
+        "duration_hours": 0.79,
+        "title": "Identity Team - Q2 Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "adaptive mfa",
+    "meeting_count": 1,
+    "total_duration_hours": 0.79,
+    "average_duration_hours": 0.79,
+    "meetings": [
+      {
+        "meeting_id": "01KQ31ED026F745FE2A55CCD",
+        "duration_hours": 0.79,
+        "title": "Identity Team - Q2 Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "compliance integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.79,
+    "average_duration_hours": 0.79,
+    "meetings": [
+      {
+        "meeting_id": "01KQ31ED026F745FE2A55CCD",
+        "duration_hours": 0.79,
+        "title": "Identity Team - Q2 Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "competitive landscape",
+    "meeting_count": 1,
+    "total_duration_hours": 0.79,
+    "average_duration_hours": 0.79,
+    "meetings": [
+      {
+        "meeting_id": "01KQ31ED026F745FE2A55CCD",
+        "duration_hours": 0.79,
+        "title": "Identity Team - Q2 Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "data loss",
+    "meeting_count": 1,
+    "total_duration_hours": 0.5,
+    "average_duration_hours": 0.5,
+    "meetings": [
+      {
+        "meeting_id": "01KQ38C4101D6774F2F02331",
+        "duration_hours": 0.5,
+        "title": "INCIDENT: Detect Pipeline Failure - War Room"
+      }
+    ]
+  },
+  {
+    "topic": "saml certificate rotation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5EC1665DCFD7A6B62A59",
+        "duration_hours": 0.17,
+        "title": "Support Case #8749 - Coastal Living Co SAML Certificate Rotation Bug"
+      }
+    ]
+  },
+  {
+    "topic": "authentication failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5EC1665DCFD7A6B62A59",
+        "duration_hours": 0.17,
+        "title": "Support Case #8749 - Coastal Living Co SAML Certificate Rotation Bug"
+      }
+    ]
+  },
+  {
+    "topic": "customer reliability concerns",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5EC1665DCFD7A6B62A59",
+        "duration_hours": 0.17,
+        "title": "Support Case #8749 - Coastal Living Co SAML Certificate Rotation Bug"
+      }
+    ]
+  },
+  {
+    "topic": "identity federation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.17,
+    "average_duration_hours": 0.17,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5EC1665DCFD7A6B62A59",
+        "duration_hours": 0.17,
+        "title": "Support Case #8749 - Coastal Living Co SAML Certificate Rotation Bug"
+      }
+    ]
+  },
+  {
+    "topic": "billing discrepancy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "meetings": [
+      {
+        "meeting_id": "01KQB632F1ADC378C42F2C03",
+        "duration_hours": 0.27,
+        "title": "Support Case #7570 - Silverline Brands Comply v2 License Upgrade"
+      }
+    ]
+  },
+  {
+    "topic": "proration error",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "meetings": [
+      {
+        "meeting_id": "01KQB632F1ADC378C42F2C03",
+        "duration_hours": 0.27,
+        "title": "Support Case #7570 - Silverline Brands Comply v2 License Upgrade"
+      }
+    ]
+  },
+  {
+    "topic": "license upgrade",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "meetings": [
+      {
+        "meeting_id": "01KQB632F1ADC378C42F2C03",
+        "duration_hours": 0.27,
+        "title": "Support Case #7570 - Silverline Brands Comply v2 License Upgrade"
+      }
+    ]
+  },
+  {
+    "topic": "credit request",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "meetings": [
+      {
+        "meeting_id": "01KQB632F1ADC378C42F2C03",
+        "duration_hours": 0.27,
+        "title": "Support Case #7570 - Silverline Brands Comply v2 License Upgrade"
+      }
+    ]
+  },
+  {
+    "topic": "product features",
+    "meeting_count": 1,
+    "total_duration_hours": 0.27,
+    "average_duration_hours": 0.27,
+    "meetings": [
+      {
+        "meeting_id": "01KQB632F1ADC378C42F2C03",
+        "duration_hours": 0.27,
+        "title": "Support Case #7570 - Silverline Brands Comply v2 License Upgrade"
+      }
+    ]
+  },
+  {
+    "topic": "outage remediation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "meetings": [
+      {
+        "meeting_id": "01KQ03B0303900521BB089CA",
+        "duration_hours": 0.59,
+        "title": "Detect Outage - Remediation Plan Review"
+      }
+    ]
+  },
+  {
+    "topic": "security monitoring",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "meetings": [
+      {
+        "meeting_id": "01KQ03B0303900521BB089CA",
+        "duration_hours": 0.59,
+        "title": "Detect Outage - Remediation Plan Review"
+      }
+    ]
+  },
+  {
+    "topic": "postmortem planning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.59,
+    "average_duration_hours": 0.59,
+    "meetings": [
+      {
+        "meeting_id": "01KQ03B0303900521BB089CA",
+        "duration_hours": 0.59,
+        "title": "Detect Outage - Remediation Plan Review"
+      }
+    ]
+  },
+  {
+    "topic": "hipaa reporting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "meetings": [
+      {
+        "meeting_id": "01KQ51DC4345D9DAE005678C",
+        "duration_hours": 0.67,
+        "title": "Aegis / Redwood Clinical - Product Feedback Session"
+      }
+    ]
+  },
+  {
+    "topic": "compliance tooling",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "meetings": [
+      {
+        "meeting_id": "01KQ51DC4345D9DAE005678C",
+        "duration_hours": 0.67,
+        "title": "Aegis / Redwood Clinical - Product Feedback Session"
+      }
+    ]
+  },
+  {
+    "topic": "feature gaps",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "meetings": [
+      {
+        "meeting_id": "01KQ51DC4345D9DAE005678C",
+        "duration_hours": 0.67,
+        "title": "Aegis / Redwood Clinical - Product Feedback Session"
+      }
+    ]
+  },
+  {
+    "topic": "roadmap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.67,
+    "average_duration_hours": 0.67,
+    "meetings": [
+      {
+        "meeting_id": "01KQ51DC4345D9DAE005678C",
+        "duration_hours": 0.67,
+        "title": "Aegis / Redwood Clinical - Product Feedback Session"
+      }
+    ]
+  },
+  {
+    "topic": "hybrid environment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ560FF1570C5E7F71D752",
+        "duration_hours": 0.76,
+        "title": "Aegis / Coastal Living Co - Protect Module Expansion"
+      }
+    ]
+  },
+  {
+    "topic": "data protection",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ560FF1570C5E7F71D752",
+        "duration_hours": 0.76,
+        "title": "Aegis / Coastal Living Co - Protect Module Expansion"
+      }
+    ]
+  },
+  {
+    "topic": "retail seasonality",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ560FF1570C5E7F71D752",
+        "duration_hours": 0.76,
+        "title": "Aegis / Coastal Living Co - Protect Module Expansion"
+      }
+    ]
+  },
+  {
+    "topic": "sla review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.8,
+    "average_duration_hours": 0.8,
+    "meetings": [
+      {
+        "meeting_id": "01KQ351E141926AB7CAB668D",
+        "duration_hours": 0.8,
+        "title": "Aegis / Northstar Pharma - Urgent: Detect Outage Impact"
+      }
+    ]
+  },
+  {
+    "topic": "okta integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5F364545B542671FF9CE",
+        "duration_hours": 0.35,
+        "title": "Support Case #3546 - Meridian Capital SCIM Provisioning Request"
+      }
+    ]
+  },
+  {
+    "topic": "deprovisioning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.35,
+    "average_duration_hours": 0.35,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5F364545B542671FF9CE",
+        "duration_hours": 0.35,
+        "title": "Support Case #3546 - Meridian Capital SCIM Provisioning Request"
+      }
+    ]
+  },
+  {
+    "topic": "pdf rendering",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ38FE02AEE5AA5157F042",
+        "duration_hours": 0.23,
+        "title": "Support Case #3296 - Pinnacle Insurance Comply v2 Report Formatting Issue"
+      }
+    ]
+  },
+  {
+    "topic": "new release issue",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ38FE02AEE5AA5157F042",
+        "duration_hours": 0.23,
+        "title": "Support Case #3296 - Pinnacle Insurance Comply v2 Report Formatting Issue"
+      }
+    ]
+  },
+  {
+    "topic": "audit deadline",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ38FE02AEE5AA5157F042",
+        "duration_hours": 0.23,
+        "title": "Support Case #3296 - Pinnacle Insurance Comply v2 Report Formatting Issue"
+      }
+    ]
+  },
+  {
+    "topic": "patch management",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQEDE682B4A8D67C657CF1",
+        "duration_hours": 0.23,
+        "title": "Support Case #3103 - Silverline Brands Detect False Positives After Patch"
+      }
+    ]
+  },
+  {
+    "topic": "behavioral detection",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQEDE682B4A8D67C657CF1",
+        "duration_hours": 0.23,
+        "title": "Support Case #3103 - Silverline Brands Detect False Positives After Patch"
+      }
+    ]
+  },
+  {
+    "topic": "customer retention risk",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQEDE682B4A8D67C657CF1",
+        "duration_hours": 0.23,
+        "title": "Support Case #3103 - Silverline Brands Detect False Positives After Patch"
+      }
+    ]
+  },
+  {
+    "topic": "baseline configuration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQEDE682B4A8D67C657CF1",
+        "duration_hours": 0.23,
+        "title": "Support Case #3103 - Silverline Brands Detect False Positives After Patch"
+      }
+    ]
+  },
+  {
+    "topic": "competitive positioning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.57,
+    "average_duration_hours": 0.57,
+    "meetings": [
+      {
+        "meeting_id": "01KQA0F0BE68E74D66EB4171",
+        "duration_hours": 0.57,
+        "title": "Competitive Response Strategy"
+      }
+    ]
+  },
+  {
+    "topic": "sales strategy",
+    "meeting_count": 1,
+    "total_duration_hours": 0.57,
+    "average_duration_hours": 0.57,
+    "meetings": [
+      {
+        "meeting_id": "01KQA0F0BE68E74D66EB4171",
+        "duration_hours": 0.57,
+        "title": "Competitive Response Strategy"
+      }
+    ]
+  },
+  {
+    "topic": "incident remediation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.57,
+    "average_duration_hours": 0.57,
+    "meetings": [
+      {
+        "meeting_id": "01KQA0F0BE68E74D66EB4171",
+        "duration_hours": 0.57,
+        "title": "Competitive Response Strategy"
+      }
+    ]
+  },
+  {
+    "topic": "product migration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.36,
+    "average_duration_hours": 0.36,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56AA6B60801ABC01AB1C",
+        "duration_hours": 0.36,
+        "title": "Support Case #8179 - Clearwater Medical Overage Charges Dispute"
+      }
+    ]
+  },
+  {
+    "topic": "outage impact",
+    "meeting_count": 1,
+    "total_duration_hours": 0.36,
+    "average_duration_hours": 0.36,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56AA6B60801ABC01AB1C",
+        "duration_hours": 0.36,
+        "title": "Support Case #8179 - Clearwater Medical Overage Charges Dispute"
+      }
+    ]
+  },
+  {
+    "topic": "alert misconfiguration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.36,
+    "average_duration_hours": 0.36,
+    "meetings": [
+      {
+        "meeting_id": "01KQ56AA6B60801ABC01AB1C",
+        "duration_hours": 0.36,
+        "title": "Support Case #8179 - Clearwater Medical Overage Charges Dispute"
+      }
+    ]
+  },
+  {
+    "topic": "documentation gap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.49,
+    "average_duration_hours": 0.49,
+    "meetings": [
+      {
+        "meeting_id": "01KQBB7C4D4789DB2F3DA9C2",
+        "duration_hours": 0.49,
+        "title": "Support Case #1750 - Vanta Health Systems SIEM Connector Issue"
+      }
+    ]
+  },
+  {
+    "topic": "estimation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3F90FF9EBC3DB3632514",
+        "duration_hours": 0.43,
+        "title": "Identity Team - Sprint Retro"
+      }
+    ]
+  },
+  {
+    "topic": "comply integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.43,
+    "average_duration_hours": 0.43,
+    "meetings": [
+      {
+        "meeting_id": "01KQ3F90FF9EBC3DB3632514",
+        "duration_hours": 0.43,
+        "title": "Identity Team - Sprint Retro"
+      }
+    ]
+  },
+  {
+    "topic": "multi-framework reporting",
+    "meeting_count": 1,
+    "total_duration_hours": 0.41,
+    "average_duration_hours": 0.41,
+    "meetings": [
+      {
+        "meeting_id": "01KQB95605C6F873C6036285",
+        "duration_hours": 0.41,
+        "title": "Aegis / Forge Industries - PCI DSS Compliance Review"
+      }
+    ]
+  },
+  {
+    "topic": "detect outage follow-up",
+    "meeting_count": 1,
+    "total_duration_hours": 0.41,
+    "average_duration_hours": 0.41,
+    "meetings": [
+      {
+        "meeting_id": "01KQB95605C6F873C6036285",
+        "duration_hours": 0.41,
+        "title": "Aegis / Forge Industries - PCI DSS Compliance Review"
+      }
+    ]
+  },
+  {
+    "topic": "event ingestion pipeline",
+    "meeting_count": 1,
+    "total_duration_hours": 0.29,
+    "average_duration_hours": 0.29,
+    "meetings": [
+      {
+        "meeting_id": "01KQ94C2B8B9B4668F3D3491",
+        "duration_hours": 0.29,
+        "title": "Support Case #6573 - Ridgeline Logistics Detect Data Gaps"
+      }
+    ]
+  },
+  {
+    "topic": "ot/scada monitoring",
+    "meeting_count": 1,
+    "total_duration_hours": 0.29,
+    "average_duration_hours": 0.29,
+    "meetings": [
+      {
+        "meeting_id": "01KQ94C2B8B9B4668F3D3491",
+        "duration_hours": 0.29,
+        "title": "Support Case #6573 - Ridgeline Logistics Detect Data Gaps"
+      }
+    ]
+  },
+  {
+    "topic": "sla credits",
+    "meeting_count": 1,
+    "total_duration_hours": 0.29,
+    "average_duration_hours": 0.29,
+    "meetings": [
+      {
+        "meeting_id": "01KQ94C2B8B9B4668F3D3491",
+        "duration_hours": 0.29,
+        "title": "Support Case #6573 - Ridgeline Logistics Detect Data Gaps"
+      }
+    ]
+  },
+  {
+    "topic": "expansion",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4D71CDFB1045A2458216",
+        "duration_hours": 0.66,
+        "title": "Aegis / Bridgeport Health - Renewal Finalization"
+      }
+    ]
+  },
+  {
+    "topic": "healthcare security",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4D71CDFB1045A2458216",
+        "duration_hours": 0.66,
+        "title": "Aegis / Bridgeport Health - Renewal Finalization"
+      }
+    ]
+  },
+  {
+    "topic": "alert tuning",
+    "meeting_count": 1,
+    "total_duration_hours": 0.6,
+    "average_duration_hours": 0.6,
+    "meetings": [
+      {
+        "meeting_id": "01KQ41FB5CCFD9EA583FB020",
+        "duration_hours": 0.6,
+        "title": "Aegis / Harborview Banking - Threat Detection Tuning"
+      }
+    ]
+  },
+  {
+    "topic": "alert routing",
+    "meeting_count": 1,
+    "total_duration_hours": 0.6,
+    "average_duration_hours": 0.6,
+    "meetings": [
+      {
+        "meeting_id": "01KQ41FB5CCFD9EA583FB020",
+        "duration_hours": 0.6,
+        "title": "Aegis / Harborview Banking - Threat Detection Tuning"
+      }
+    ]
+  },
+  {
+    "topic": "sla",
+    "meeting_count": 1,
+    "total_duration_hours": 0.58,
+    "average_duration_hours": 0.58,
+    "meetings": [
+      {
+        "meeting_id": "01KQ45C76AF3AEA6B3EA6697",
+        "duration_hours": 0.58,
+        "title": "Aegis / Steelpoint Manufacturing - Contract Review"
+      }
+    ]
+  },
+  {
+    "topic": "cmmc",
+    "meeting_count": 1,
+    "total_duration_hours": 0.58,
+    "average_duration_hours": 0.58,
+    "meetings": [
+      {
+        "meeting_id": "01KQ45C76AF3AEA6B3EA6697",
+        "duration_hours": 0.58,
+        "title": "Aegis / Steelpoint Manufacturing - Contract Review"
+      }
+    ]
+  },
+  {
+    "topic": "outage recovery",
+    "meeting_count": 1,
+    "total_duration_hours": 0.46,
+    "average_duration_hours": 0.46,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5D47170D4828E89EDE37",
+        "duration_hours": 0.46,
+        "title": "Support Case #7537 - Forge Industries Detect Recovery Confirmation"
+      }
+    ]
+  },
+  {
+    "topic": "incident root cause",
+    "meeting_count": 1,
+    "total_duration_hours": 0.46,
+    "average_duration_hours": 0.46,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5D47170D4828E89EDE37",
+        "duration_hours": 0.46,
+        "title": "Support Case #7537 - Forge Industries Detect Recovery Confirmation"
+      }
+    ]
+  },
+  {
+    "topic": "data integrity",
+    "meeting_count": 1,
+    "total_duration_hours": 0.46,
+    "average_duration_hours": 0.46,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5D47170D4828E89EDE37",
+        "duration_hours": 0.46,
+        "title": "Support Case #7537 - Forge Industries Detect Recovery Confirmation"
+      }
+    ]
+  },
+  {
+    "topic": "post-incident report",
+    "meeting_count": 1,
+    "total_duration_hours": 0.46,
+    "average_duration_hours": 0.46,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5D47170D4828E89EDE37",
+        "duration_hours": 0.46,
+        "title": "Support Case #7537 - Forge Industries Detect Recovery Confirmation"
+      }
+    ]
+  },
+  {
+    "topic": "architectural remediation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.46,
+    "average_duration_hours": 0.46,
+    "meetings": [
+      {
+        "meeting_id": "01KQ5D47170D4828E89EDE37",
+        "duration_hours": 0.46,
+        "title": "Support Case #7537 - Forge Industries Detect Recovery Confirmation"
+      }
+    ]
+  },
+  {
+    "topic": "product add-on",
+    "meeting_count": 1,
+    "total_duration_hours": 0.56,
+    "average_duration_hours": 0.56,
+    "meetings": [
+      {
+        "meeting_id": "01KQ1DC6CA536DE1B31ED8F5",
+        "duration_hours": 0.56,
+        "title": "Aegis / Atlas Precision - Contract Discussion"
+      }
+    ]
+  },
+  {
+    "topic": "mfa failure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9772B2348F500FB09D1E",
+        "duration_hours": 0.23,
+        "title": "Support Case #3677 - Coastal Living Co MFA Token Failures"
+      }
+    ]
+  },
+  {
+    "topic": "totp",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9772B2348F500FB09D1E",
+        "duration_hours": 0.23,
+        "title": "Support Case #3677 - Coastal Living Co MFA Token Failures"
+      }
+    ]
+  },
+  {
+    "topic": "okta sso integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9772B2348F500FB09D1E",
+        "duration_hours": 0.23,
+        "title": "Support Case #3677 - Coastal Living Co MFA Token Failures"
+      }
+    ]
+  },
+  {
+    "topic": "p1 escalation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9772B2348F500FB09D1E",
+        "duration_hours": 0.23,
+        "title": "Support Case #3677 - Coastal Living Co MFA Token Failures"
+      }
+    ]
+  },
+  {
+    "topic": "user lockout",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9772B2348F500FB09D1E",
+        "duration_hours": 0.23,
+        "title": "Support Case #3677 - Coastal Living Co MFA Token Failures"
+      }
+    ]
+  },
+  {
+    "topic": "reliability concern",
+    "meeting_count": 1,
+    "total_duration_hours": 0.23,
+    "average_duration_hours": 0.23,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9772B2348F500FB09D1E",
+        "duration_hours": 0.23,
+        "title": "Support Case #3677 - Coastal Living Co MFA Token Failures"
+      }
+    ]
+  },
+  {
+    "topic": "hybrid infrastructure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9BB82FD97C9607D57E90",
+        "duration_hours": 0.51,
+        "title": "Aegis / Coastal Living Co - Onboarding Kickoff"
+      }
+    ]
+  },
+  {
+    "topic": "aws integration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.51,
+    "average_duration_hours": 0.51,
+    "meetings": [
+      {
+        "meeting_id": "01KQ9BB82FD97C9607D57E90",
+        "duration_hours": 0.51,
+        "title": "Aegis / Coastal Living Co - Onboarding Kickoff"
+      }
+    ]
+  },
+  {
+    "topic": "win-loss analysis",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4529010F423FD9DB40BD",
+        "duration_hours": 0.28,
+        "title": "Win/Loss Analysis - Q1"
+      }
+    ]
+  },
+  {
+    "topic": "competitive intelligence",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4529010F423FD9DB40BD",
+        "duration_hours": 0.28,
+        "title": "Win/Loss Analysis - Q1"
+      }
+    ]
+  },
+  {
+    "topic": "reliability / outage impact",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4529010F423FD9DB40BD",
+        "duration_hours": 0.28,
+        "title": "Win/Loss Analysis - Q1"
+      }
+    ]
+  },
+  {
+    "topic": "sales process",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4529010F423FD9DB40BD",
+        "duration_hours": 0.28,
+        "title": "Win/Loss Analysis - Q1"
+      }
+    ]
+  },
+  {
+    "topic": "collateral gaps",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4529010F423FD9DB40BD",
+        "duration_hours": 0.28,
+        "title": "Win/Loss Analysis - Q1"
+      }
+    ]
+  },
+  {
+    "topic": "q1 review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.28,
+    "average_duration_hours": 0.28,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4529010F423FD9DB40BD",
+        "duration_hours": 0.28,
+        "title": "Win/Loss Analysis - Q1"
+      }
+    ]
+  },
+  {
+    "topic": "identity roadmap",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4D504CE09A8F6ECA1F5A",
+        "duration_hours": 0.66,
+        "title": "Product Sync - Identity Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "mfa policy engine",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4D504CE09A8F6ECA1F5A",
+        "duration_hours": 0.66,
+        "title": "Product Sync - Identity Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "sso connectors",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4D504CE09A8F6ECA1F5A",
+        "duration_hours": 0.66,
+        "title": "Product Sync - Identity Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "qa process",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4D504CE09A8F6ECA1F5A",
+        "duration_hours": 0.66,
+        "title": "Product Sync - Identity Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "infrastructure bottleneck",
+    "meeting_count": 1,
+    "total_duration_hours": 0.66,
+    "average_duration_hours": 0.66,
+    "meetings": [
+      {
+        "meeting_id": "01KQ4D504CE09A8F6ECA1F5A",
+        "duration_hours": 0.66,
+        "title": "Product Sync - Identity Roadmap"
+      }
+    ]
+  },
+  {
+    "topic": "qa sign-off",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "meetings": [
+      {
+        "meeting_id": "01KQCF9872BF130D33B1B5EC",
+        "duration_hours": 0.69,
+        "title": "Comply v2 - Launch Day Checklist"
+      }
+    ]
+  },
+  {
+    "topic": "safari bug",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "meetings": [
+      {
+        "meeting_id": "01KQCF9872BF130D33B1B5EC",
+        "duration_hours": 0.69,
+        "title": "Comply v2 - Launch Day Checklist"
+      }
+    ]
+  },
+  {
+    "topic": "hipaa validation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "meetings": [
+      {
+        "meeting_id": "01KQCF9872BF130D33B1B5EC",
+        "duration_hours": 0.69,
+        "title": "Comply v2 - Launch Day Checklist"
+      }
+    ]
+  },
+  {
+    "topic": "incident communications",
+    "meeting_count": 1,
+    "total_duration_hours": 0.69,
+    "average_duration_hours": 0.69,
+    "meetings": [
+      {
+        "meeting_id": "01KQCF9872BF130D33B1B5EC",
+        "duration_hours": 0.69,
+        "title": "Comply v2 - Launch Day Checklist"
+      }
+    ]
+  },
+  {
+    "topic": "post-incident review",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ764171AC27A3A94DC695",
+        "duration_hours": 0.76,
+        "title": "Detect Reliability - 30-Day Review"
+      }
+    ]
+  },
+  {
+    "topic": "compliance risk",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ764171AC27A3A94DC695",
+        "duration_hours": 0.76,
+        "title": "Detect Reliability - 30-Day Review"
+      }
+    ]
+  },
+  {
+    "topic": "internal communications",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ764171AC27A3A94DC695",
+        "duration_hours": 0.76,
+        "title": "Detect Reliability - 30-Day Review"
+      }
+    ]
+  },
+  {
+    "topic": "product early access",
+    "meeting_count": 1,
+    "total_duration_hours": 0.76,
+    "average_duration_hours": 0.76,
+    "meetings": [
+      {
+        "meeting_id": "01KQ764171AC27A3A94DC695",
+        "duration_hours": 0.76,
+        "title": "Detect Reliability - 30-Day Review"
+      }
+    ]
+  },
+  {
+    "topic": "multi-framework coverage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0DFE299AC7A74E8022CA",
+        "duration_hours": 0.48,
+        "title": "Aegis / Redwood Clinical - ISO 27001 Preparation"
+      }
+    ]
+  },
+  {
+    "topic": "evidence collection",
+    "meeting_count": 1,
+    "total_duration_hours": 0.37,
+    "average_duration_hours": 0.37,
+    "meetings": [
+      {
+        "meeting_id": "01KQAFB8DBF6E1E2FDEF0B75",
+        "duration_hours": 0.37,
+        "title": "Aegis / Maplewood Goods - SOC 2 Prep Review"
+      }
+    ]
+  },
+  {
+    "topic": "performance degradation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "meetings": [
+      {
+        "meeting_id": "01KQD1270E98A7DFC55ADCF8",
+        "duration_hours": 0.39,
+        "title": "Protect Performance - Scalability Concerns"
+      }
+    ]
+  },
+  {
+    "topic": "architecture scalability",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "meetings": [
+      {
+        "meeting_id": "01KQD1270E98A7DFC55ADCF8",
+        "duration_hours": 0.39,
+        "title": "Protect Performance - Scalability Concerns"
+      }
+    ]
+  },
+  {
+    "topic": "incident risk",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "meetings": [
+      {
+        "meeting_id": "01KQD1270E98A7DFC55ADCF8",
+        "duration_hours": 0.39,
+        "title": "Protect Performance - Scalability Concerns"
+      }
+    ]
+  },
+  {
+    "topic": "sales alignment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "meetings": [
+      {
+        "meeting_id": "01KQD1270E98A7DFC55ADCF8",
+        "duration_hours": 0.39,
+        "title": "Protect Performance - Scalability Concerns"
+      }
+    ]
+  },
+  {
+    "topic": "backup infrastructure",
+    "meeting_count": 1,
+    "total_duration_hours": 0.39,
+    "average_duration_hours": 0.39,
+    "meetings": [
+      {
+        "meeting_id": "01KQD1270E98A7DFC55ADCF8",
+        "duration_hours": 0.39,
+        "title": "Protect Performance - Scalability Concerns"
+      }
+    ]
+  },
+  {
+    "topic": "kafka configuration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0CAE7F064EC93F0540CA",
+        "duration_hours": 0.48,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "comply v2 launch",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0CAE7F064EC93F0540CA",
+        "duration_hours": 0.48,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "resource allocation",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0CAE7F064EC93F0540CA",
+        "duration_hours": 0.48,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "timeline risk",
+    "meeting_count": 1,
+    "total_duration_hours": 0.48,
+    "average_duration_hours": 0.48,
+    "meetings": [
+      {
+        "meeting_id": "01KQ0CAE7F064EC93F0540CA",
+        "duration_hours": 0.48,
+        "title": "Weekly Engineering Standup"
+      }
+    ]
+  },
+  {
+    "topic": "upgrade rollout",
+    "meeting_count": 1,
+    "total_duration_hours": 0.91,
+    "average_duration_hours": 0.91,
+    "meetings": [
+      {
+        "meeting_id": "01KQ54917E3931712516916D",
+        "duration_hours": 0.91,
+        "title": "Aegis / Nimbus Platform - Comply v2 Preview"
+      }
+    ]
+  },
+  {
+    "topic": "sso outage",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "meetings": [
+      {
+        "meeting_id": "01KQADC32D89E2B76B698E84",
+        "duration_hours": 0.4,
+        "title": "Support Case #6635 - Nova Retail Group SSO Login Failures"
+      }
+    ]
+  },
+  {
+    "topic": "identity module regression",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "meetings": [
+      {
+        "meeting_id": "01KQADC32D89E2B76B698E84",
+        "duration_hours": 0.4,
+        "title": "Support Case #6635 - Nova Retail Group SSO Login Failures"
+      }
+    ]
+  },
+  {
+    "topic": "saml configuration",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "meetings": [
+      {
+        "meeting_id": "01KQADC32D89E2B76B698E84",
+        "duration_hours": 0.4,
+        "title": "Support Case #6635 - Nova Retail Group SSO Login Failures"
+      }
+    ]
+  },
+  {
+    "topic": "patch deployment",
+    "meeting_count": 1,
+    "total_duration_hours": 0.4,
+    "average_duration_hours": 0.4,
+    "meetings": [
+      {
+        "meeting_id": "01KQADC32D89E2B76B698E84",
+        "duration_hours": 0.4,
+        "title": "Support Case #6635 - Nova Retail Group SSO Login Failures"
+      }
+    ]
+  }
+]
